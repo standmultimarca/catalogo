@@ -402,17 +402,20 @@ a {
 .product-media {
   position: relative;
   aspect-ratio: 1 / 1;
-  background: var(--surface-soft);
+  background: #ffffff; /* fondo limpio tipo e-commerce para envases */
+  padding: 0.9rem;   /* aire alrededor para que no peguen al borde */
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
+  border-bottom: 1px solid var(--border);
 }
 
 .product-media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain; /* muestra el producto completo sin recortarlo */
+  object-position: center;
 }
 
 .product-badge {
