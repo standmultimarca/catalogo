@@ -578,6 +578,20 @@ a {
   color: var(--accent-dark);
 }
 
+.contact-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.contact-icon {
+  width: 18px;
+  height: 18px;
+  color: var(--accent-dark);
+  flex-shrink: 0;
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
