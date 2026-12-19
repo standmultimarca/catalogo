@@ -8,13 +8,14 @@
                   "address":  "Cr 74 #109-17, MedellÃ­n, Colombia",
                   "currency":  "COP",
                   "loyaltyProgram":  "Club Puntos Multimarca",
-                  "promoRule":  {
-                                    "enabled":  true,
-                                    "minItems":  4,
-                                    "badgeText":  "Promo 4+ productos",
-                                    "description":  "Por compras desde 4 productos elige obsequio: cosmetiquera, termo o llavero."
-                                },
-                  "shippingNote":  "EnvÃ­os a todo el paÃ­s, pago seguro y cambios y devoluciones.",
+                  "promoRule": {
+                    "enabled": true,
+                    "minItems": 0,
+                    "minSubtotal": 250000,
+                    "badgeText": "Promo 4+ productos",
+                    "description": "Por compras desde 4 productos y $250.000 elige obsequio: cosmetiquera, termo o llavero."
+                  },
+                  "shippingNote":  "Envíos a todo el paí­s, pago seguro, cambios y devoluciones.",
                   "priceGuarantee":  "Precios oficiales garantizados."
               },
     "brands":  [
