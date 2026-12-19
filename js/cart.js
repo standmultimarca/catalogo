@@ -59,9 +59,15 @@ export class CartManager {
   }
 
   qualifiesForPromo() {
+    const rule = this.store.promoRule;
+    if (!rule?.enabled) return false;
+
+    const minItems = rule.minItems || 4;
+    const minSubtotal = rule.minSubtotal || 250000;
+
     return (
-      this.store.promoRule?.enabled &&
-      this.getTotalItems() >= (this.store.promoRule.minItems || 4)
+      this.getTotalItems() >= minItems &&
+      this.getSubtotal() >= minSubtotal
     );
   }
 
