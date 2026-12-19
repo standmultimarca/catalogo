@@ -62,11 +62,17 @@ function getSelectedDeliveryMode() {
 
 function syncDeliveryVisibility() {
   const isDelivery = getSelectedDeliveryMode() === 'delivery';
-  els.deliveryFields.classList.toggle('hidden', !isDelivery);
+  if (els.deliveryFields) {
+    els.deliveryFields.classList.toggle('hidden', !isDelivery);
+  }
 
-  const needsCc = isDelivery && els.outsideMetroArea.checked;
-  els.customerIdNumber.classList.toggle('hidden', !needsCc);
-  els.checkoutError.classList.add('hidden');
+  const needsCc = Boolean(isDelivery && els.outsideMetroArea?.checked);
+  if (els.customerIdNumber) {
+    els.customerIdNumber.classList.toggle('hidden', !needsCc);
+  }
+  if (els.checkoutError) {
+    els.checkoutError.classList.add('hidden');
+  }
 }
 
 function showToast(message) {
