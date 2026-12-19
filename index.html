@@ -64,7 +64,7 @@
     <!-- Hero -->
     <section class="hero">
       <div class="container hero-inner">
-        <span class="eyebrow">Tienda multimarca · Medellín & envíos nacionales</span>
+        <span class="eyebrow">Tienda multimarca · Medellín &amp; envíos nacionales</span>
         <h1>Encuentra las mejores marcas en un solo lugar</h1>
         <p class="hero-copy">
           Productos seleccionados de capilar, skincare, maquillaje y cuidado corporal con precios oficiales garantizados y atención directa por WhatsApp.
@@ -210,14 +210,50 @@
 
     <div class="cart-footer">
       <div class="checkout-fields">
-        <input type="text" id="customerName" placeholder="Tu nombre (opcional)" />
+        <fieldset class="delivery-mode-group">
+          <legend>Tipo de entrega</legend>
+          <label class="radio-option">
+            <input type="radio" name="deliveryMode" value="pickup" checked />
+            <span>Recoger en tienda (Cr 74 #109-17, Medellín)</span>
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="deliveryMode" value="delivery" />
+            <span>A domicilio</span>
+          </label>
+        </fieldset>
+
+        <input type="text" id="customerName" placeholder="Nombre completo *" required />
+
+        <div id="deliveryFields" class="delivery-fields hidden">
+          <input type="text" id="deliveryAddress" placeholder="Dirección *" />
+          <input type="tel" id="deliveryPhone" placeholder="Teléfono / WhatsApp *" />
+          <input type="text" id="deliveryCity" placeholder="Ciudad *" />
+          <input type="text" id="deliveryDepartment" placeholder="Departamento *" />
+          <input type="email" id="deliveryEmail" placeholder="Correo electrónico (opcional)" />
+
+          <label class="checkbox-option">
+            <input type="checkbox" id="outsideMetroArea" />
+            <span>¿Envío fuera del Área Metropolitana?</span>
+          </label>
+
+          <input
+            type="text"
+            id="customerIdNumber"
+            placeholder="Cédula / CC (obligatoria fuera del Área Metropolitana)"
+            class="hidden"
+          />
+        </div>
+
         <input type="text" id="employeeCode" placeholder="Código convenio / fondo (opcional)" />
+
         <select id="giftChoice" class="hidden" aria-label="Elige tu obsequio">
           <option value="">Elige tu obsequio (Promo 4+)</option>
           <option value="Cosmetiquera">Cosmetiquera</option>
           <option value="Termo">Termo</option>
           <option value="Llavero">Llavero</option>
         </select>
+
+        <p class="form-error hidden" id="checkoutError" role="alert"></p>
       </div>
 
       <div class="cart-summary">

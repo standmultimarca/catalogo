@@ -28,8 +28,17 @@ const els = {
   promoMeterText: document.getElementById('promoMeterText'),
   promoProgressBar: document.getElementById('promoProgressBar'),
   customerName: document.getElementById('customerName'),
+  deliveryFields: document.getElementById('deliveryFields'),
+  deliveryAddress: document.getElementById('deliveryAddress'),
+  deliveryPhone: document.getElementById('deliveryPhone'),
+  deliveryCity: document.getElementById('deliveryCity'),
+  deliveryDepartment: document.getElementById('deliveryDepartment'),
+  deliveryEmail: document.getElementById('deliveryEmail'),
+  outsideMetroArea: document.getElementById('outsideMetroArea'),
+  customerIdNumber: document.getElementById('customerIdNumber'),
   employeeCode: document.getElementById('employeeCode'),
   giftChoice: document.getElementById('giftChoice'),
+  checkoutError: document.getElementById('checkoutError'),
   cartTotalUnits: document.getElementById('cartTotalUnits'),
   cartSubtotal: document.getElementById('cartSubtotal'),
   sendWhatsAppBtn: document.getElementById('sendWhatsAppBtn'),
@@ -46,6 +55,19 @@ const PLACEHOLDER_IMG =
       <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#8c6a4a" font-family="Georgia, serif" font-size="22">Stand Multimarca</text>
     </svg>`
   );
+
+function getSelectedDeliveryMode() {
+  return document.querySelector('input[name="deliveryMode"]:checked')?.value || 'pickup';
+}
+
+function syncDeliveryVisibility() {
+  const isDelivery = getSelectedDeliveryMode() === 'delivery';
+  els.deliveryFields.classList.toggle('hidden', !isDelivery);
+
+  const needsCc = isDelivery && els.outsideMetroArea.checked;
+  els.customerIdNumber.classList.toggle('hidden', !needsCc);
+  els.checkoutError.classList.add('hidden');
+}
 
 function showToast(message) {
   els.toast.textContent = message;
@@ -66,7 +88,6 @@ function formatPrice(price) {
 }
 
 function renderFilters() {
-  // Categorías
   const chipsHtml = [
     `<button type="button" class="chip ${state.selectedCategory === 'all' ? 'active' : ''}" data-category="all">Todas</button>`,
     ...state.data.categories.map(
@@ -76,7 +97,6 @@ function renderFilters() {
   ].join('');
   els.categoryChips.innerHTML = chipsHtml;
 
-  // Marcas
   const brandsHtml = [
     `<option value="all">Todas las marcas</option>`,
     ...state.data.brands.map(
@@ -277,6 +297,11 @@ function bindEvents() {
     renderCart();
   });
 
+  document.querySelectorAll('input[name="deliveryMode"]').forEach((radio) => {
+    radio.addEventListener('change', syncDeliveryVisibility);
+  });
+  els.outsideMetroArea.addEventListener('change', syncDeliveryVisibility);
+
   els.openCartBtn.addEventListener('click', openCart);
   els.closeCartBtn.addEventListener('click', closeCart);
   els.cartOverlay.addEventListener('click', closeCart);
@@ -287,11 +312,29 @@ function bindEvents() {
   });
 
   els.sendWhatsAppBtn.addEventListener('click', () => {
-    const url = state.cart.buildWhatsAppUrl({
+    const payload = {
+      deliveryMode: getSelectedDeliveryMode(),
       customerName: els.customerName.value,
+      address: els.deliveryAddress.value,
+      phone: els.deliveryPhone.value,
+      city: els.deliveryCity.value,
+      department: els.deliveryDepartment.value,
+      email: els.deliveryEmail.value,
+      outsideMetroArea: els.outsideMetroArea.checked,
+      idNumber: els.customerIdNumber.value,
       employeeCode: els.employeeCode.value,
       giftChoice: els.giftChoice.value
-    });
+    };
+
+    const validation = state.cart.validateCheckout(payload);
+    if (!validation.valid) {
+      els.checkoutError.textContent = validation.message;
+      els.checkoutError.classList.remove('hidden');
+      return;
+    }
+
+    els.checkoutError.classList.add('hidden');
+    const url = state.cart.buildWhatsAppUrl(payload);
     if (!url) return;
     window.open(url, '_blank', 'noopener,noreferrer');
   });
@@ -310,6 +353,7 @@ async function init() {
       els.promoBanner.innerHTML = `<span>✨ ${state.data.store.promoRule.description} · ${state.data.store.shippingNote}</span>`;
     }
 
+    syncDeliveryVisibility();
     renderFilters();
     renderProducts();
     renderCart();
