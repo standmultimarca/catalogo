@@ -207,6 +207,7 @@ function renderCart() {
   els.cartSubtotal.textContent = subtotal > 0 ? state.cart.formatCOP(subtotal) : 'Por confirmar';
   els.promoProgressBar.style.width = `${progress}%`;
 
+  // Solo afecta el mensaje y el selector de obsequio
   if (state.cart.qualifiesForPromo()) {
     els.promoMeterText.textContent = '¡Promo 4+ desbloqueada! Elige tu obsequio abajo 🎁';
     els.giftChoice.classList.remove('hidden');
@@ -225,7 +226,32 @@ function renderCart() {
         `Te faltan ${state.cart.formatCOP(missingSubtotal)} para desbloquear tu obsequio 🎁`;
     }
   }
-  // ... resto de renderCart() sin cambios
+
+  // Habilitar o deshabilitar el botón según si hay productos (sin importar el valor)
+  if (state.cart.items.length === 0) {
+    els.cartItems.innerHTML = `<p class="cart-empty">Tu carrito está vacío.<br/>Agrega tus productos favoritos para armar tu pedido.</p>`;
+    els.sendWhatsAppBtn.disabled = true;
+    return;
+  }
+
+  els.sendWhatsAppBtn.disabled = false;
+  els.cartItems.innerHTML = state.cart.items
+    .map(
+      (item) => `
+      <div class="cart-item">
+        <div class="cart-item-info">
+          <h4>${item.name}</h4>
+          <span>${item.size ? item.size + ' · ' : ''}${formatPrice(item.price)}</span>
+        </div>
+        <div class="qty-controls">
+          <button type="button" data-qty-id="${item.id}" data-delta="-1" aria-label="Quitar uno">−</button>
+          <strong>${item.qty}</strong>
+          <button type="button" data-qty-id="${item.id}" data-delta="1" aria-label="Agregar uno">+</button>
+        </div>
+      </div>
+    `
+    )
+    .join('');
 }
 
 function openCart() {
