@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stand Multimarca — Catálogo Oficial</title>
+  <meta
+    name="description"
+    content="Encuentra las mejores marcas de belleza, capilar, skincare y maquillaje en un solo lugar. Envíos a todo el país."
+  />
+
+  <!-- Tipografías Google Fonts: Playfair Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Barra superior de anuncio -->
+  <div class="announcement-bar" id="promoBanner">
+    <span>✨ Promo 4+ productos: elige obsequio (cosmetiquera, termo o llavero) · Envíos a todo el país</span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="Stand Multimarca inicio">
+        <img
+          src="logo/Logo%20SM.png"
+          alt="Logo Stand Multimarca"
+          onerror="this.style.display='none'"
+        />
+        <span class="brand-name">Stand Multimarca</span>
+      </a>
+
+      <nav class="header-nav">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <button
+        type="button"
+        class="cart-trigger"
+        id="openCartBtn"
+        aria-label="Abrir carrito de compras"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+          <path d="M3 6h18" />
+          <path d="M16 10a4 4 0 0 1-8 0" />
+        </svg>
+        <span class="cart-label">Carrito</span>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <span class="eyebrow">Tienda multimarca · Medellín & envíos nacionales</span>
+        <h1>Encuentra las mejores marcas en un solo lugar</h1>
+        <p class="hero-copy">
+          Productos seleccionados de capilar, skincare, maquillaje y cuidado corporal con precios oficiales garantizados y atención directa por WhatsApp.
+        </p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="btn btn-primary">Ver productos</a>
+          <a
+            href="https://wa.me/573007120384?text=Hola%20Stand%20Multimarca%2C%20quisiera%20recibir%20asesor%C3%ADa."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+          >
+            Contáctanos
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo -->
+    <section class="catalog-section" id="catalogo">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Nuestro catálogo</h2>
+            <p class="results-count" id="resultsCount">Cargando productos...</p>
+          </div>
+          <div class="sort-wrapper">
+            <label for="sortSelect">Ordenar por</label>
+            <select id="sortSelect">
+              <option value="featured">Destacados</option>
+              <option value="price-asc">Menor precio</option>
+              <option value="price-desc">Mayor precio</option>
+              <option value="name-asc">Nombre (A–Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Barra de búsqueda y filtro de marca -->
+        <div class="toolbar">
+          <div class="search-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Buscar producto o marca (ej. Milagros, Shampoo, Ani-K)..."
+              autocomplete="off"
+            />
+          </div>
+
+          <select id="brandSelect" aria-label="Filtrar por marca">
+            <option value="all">Todas las marcas</option>
+          </select>
+        </div>
+
+        <!-- Chips de categoría -->
+        <div class="category-chips" id="categoryChips" role="tablist" aria-label="Categorías">
+          <button type="button" class="chip active" data-category="all">Todas</button>
+        </div>
+
+        <!-- Grilla de productos -->
+        <div class="product-grid" id="productGrid"></div>
+
+        <!-- Estado vacío -->
+        <div class="empty-state hidden" id="emptyState">
+          <h3>No encontramos productos con esos filtros</h3>
+          <p>Intenta limpiar la búsqueda o seleccionar otra categoría o marca.</p>
+          <button type="button" class="btn btn-outline" id="resetFiltersBtn">
+            Limpiar filtros
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="benefits-section" id="beneficios">
+      <div class="container benefits-grid">
+        <article class="benefit-card">
+          <h3>Envíos a todo el país</h3>
+          <p>Despachos rápidos desde Medellín o retiro directo en nuestra tienda física.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>Precios oficiales</h3>
+          <p>Trabajamos con marcas originales y precios oficiales garantizados.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>Club Puntos Multimarca</h3>
+          <p>Acumula beneficios en tus compras y accede a promociones exclusivas.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>Cambios y devoluciones</h3>
+          <p>Acompañamiento personalizado antes y después de tu compra por WhatsApp.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact-section" id="contacto">
+      <div class="container contact-inner">
+        <div>
+          <span class="eyebrow">Atención directa</span>
+          <h2>¿Tienes dudas sobre tu rutina o pedido?</h2>
+          <p>
+            Escríbenos para recibir asesoría personalizada, confirmar disponibilidad o aplicar tu código de convenio.
+          </p>
+        </div>
+        <div class="contact-details">
+          <p><strong>Dirección:</strong> Cr 74 #109-17, Medellín, Colombia</p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/573007120384" target="_blank" rel="noopener noreferrer">300 712 0384</a></p>
+          <p><strong>Correo:</strong> <a href="mailto:standmultimarca@gmail.com">standmultimarca@gmail.com</a></p>
+          <p><strong>Instagram / TikTok:</strong> @standmultimarca</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="currentYear"></span> Stand Multimarca. Todos los derechos reservados.</p>
+      <p>Hecho para compras rápidas por WhatsApp.</p>
+    </div>
+  </footer>
+
+  <!-- Overlay y Drawer del Carrito -->
+  <div class="drawer-overlay hidden" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Carrito de compras">
+    <div class="cart-header">
+      <h3>Tu pedido</h3>
+      <button type="button" class="icon-btn" id="closeCartBtn" aria-label="Cerrar carrito">✕</button>
+    </div>
+
+    <!-- Barra de progreso Promo 4+ -->
+    <div class="promo-meter" id="promoMeter">
+      <p id="promoMeterText">Agrega 4 productos para desbloquear tu obsequio 🎁</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="promoProgressBar" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+      <div class="checkout-fields">
+        <input type="text" id="customerName" placeholder="Tu nombre (opcional)" />
+        <input type="text" id="employeeCode" placeholder="Código convenio / fondo (opcional)" />
+        <select id="giftChoice" class="hidden" aria-label="Elige tu obsequio">
+          <option value="">Elige tu obsequio (Promo 4+)</option>
+          <option value="Cosmetiquera">Cosmetiquera</option>
+          <option value="Termo">Termo</option>
+          <option value="Llavero">Llavero</option>
+        </select>
+      </div>
+
+      <div class="cart-summary">
+        <div class="summary-row">
+          <span>Unidades</span>
+          <strong id="cartTotalUnits">0</strong>
+        </div>
+        <div class="summary-row total">
+          <span>Subtotal estimado</span>
+          <strong id="cartSubtotal">$0</strong>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-whatsapp" id="sendWhatsAppBtn" disabled>
+        Pedir por WhatsApp
+      </button>
+      <button type="button" class="btn-link" id="clearCartBtn">Vaciar carrito</button>
+    </div>
+  </aside>
+
+  <!-- Toast de confirmación -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

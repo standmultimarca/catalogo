@@ -1,0 +1,156 @@
+{
+  "store": {
+    "name": "Stand Multimarca",
+    "handle": "@standmultimarca",
+    "sourceCatalogUrl": "https://tienda.treinta.co/standmultimarca",
+    "whatsappNumber": "573007120384",
+    "email": "standmultimarca@gmail.com",
+    "address": "Cr 74 #109-17, Medellín, Colombia",
+    "currency": "COP",
+    "loyaltyProgram": "Club Puntos Multimarca",
+    "promoRule": {
+      "enabled": true,
+      "minItems": 4,
+      "badgeText": "Promo 4+ productos",
+      "description": "Por compras desde 4 productos elige obsequio: cosmetiquera, termo o llavero."
+    },
+    "shippingNote": "Envíos a todo el país, pago seguro y cambios y devoluciones.",
+    "priceGuarantee": "Precios oficiales garantizados."
+  },
+  "typography": {
+    "display": "Playfair Display",
+    "body": "DM Sans"
+  },
+  "brands": [
+    { "id": "milagros", "name": "Milagros" },
+    { "id": "origen-botanico", "name": "Origen Botánico" },
+    { "id": "natural-sant", "name": "Natural Sant" },
+    { "id": "ani-k", "name": "Ani-K" },
+    { "id": "bioaqua", "name": "Bioaqua" },
+    { "id": "vogue", "name": "Vogue" },
+    { "id": "prosa", "name": "Prosa" },
+    { "id": "click-hair", "name": "Click Hair" },
+    { "id": "glow-shine", "name": "Glow Shine" },
+    { "id": "bloomshell", "name": "Bloomshell" },
+    { "id": "dani-duke", "name": "Dani Duke" }
+  ],
+  "categories": [
+    { "id": "capilar", "name": "Capilar" },
+    { "id": "corporal", "name": "Corporal" },
+    { "id": "facial", "name": "Facial" },
+    { "id": "maquillaje", "name": "Maquillaje" },
+    { "id": "skin-care", "name": "Skin Care" }
+  ],
+  "products": [
+    {
+      "id": "SM-PR-001",
+      "name": "Aceite para Pestañas 15ml Prosa",
+      "brandId": "prosa",
+      "categoryId": "maquillaje",
+      "size": "15 ml",
+      "price": 0,
+      "badge": "Destacado",
+      "inStock": true,
+      "image": "assets/products/prosa-aceite-pestanas-15ml.webp"
+    },
+    {
+      "id": "SM-ML-002",
+      "name": "Acondicionador de Arroz y linaza Milagros",
+      "brandId": "milagros",
+      "categoryId": "capilar",
+      "size": "",
+      "price": 0,
+      "badge": "",
+      "inStock": true,
+      "image": "assets/products/milagros-acondicionador-arroz-linaza.webp"
+    },
+    {
+      "id": "SM-AK-003",
+      "name": "Base y corrector 2 en 1 Ani-K",
+      "brandId": "ani-k",
+      "categoryId": "maquillaje",
+      "size": "",
+      "price": 0,
+      "badge": "",
+      "inStock": true,
+      "image": "assets/products/ani-k-base-corrector-2en1.webp"
+    },
+    {
+      "id": "SM-NS-004",
+      "name": "Batanavital Mascarilla Hidratante Natural Sant",
+      "brandId": "natural-sant",
+      "categoryId": "capilar",
+      "size": "",
+      "price": 0,
+      "badge": "",
+      "inStock": true,
+      "image": "assets/products/natural-sant-batanavital.webp"
+    },
+    {
+      "id": "SM-GS-005",
+      "name": "Brilli Combo Dorado Glow Shine",
+      "brandId": "glow-shine",
+      "categoryId": "corporal",
+      "size": "",
+      "price": 0,
+      "badge": "Combo",
+      "inStock": true,
+      "image": "assets/products/glow-shine-brilli-combo-dorado.webp"
+    },
+    {
+      "id": "SM-BS-006",
+      "name": "Corrector Bloomshell 10ml",
+      "brandId": "bloomshell",
+      "categoryId": "maquillaje",
+      "size": "10 ml",
+      "price": 0,
+      "badge": "",
+      "inStock": true,
+      "image": "assets/products/bloomshell-corrector-10ml.webp"
+    },
+    {
+      "id": "SM-OB-007",
+      "name": "Keratina Evolución 250ml Origen Botanico",
+      "brandId": "origen-botanico",
+      "categoryId": "capilar",
+      "size": "250 ml",
+      "price": 0,
+      "badge": "",
+      "inStock": true,
+      "image": "assets/products/origen-botanico-keratina-250ml.webp"
+    },
+    {
+      "id": "SM-BQ-008",
+      "name": "Kit de Lujo Ácido Hialurónico Bioaqua",
+      "brandId": "bioaqua",
+      "categoryId": "skin-care",
+      "size": "Kit",
+      "price": 0,
+      "badge": "Kit",
+      "inStock": true,
+      "image": "assets/products/bioaqua-kit-acido-hialuronico.webp"
+    },
+    {
+      "id": "SM-DD-009",
+      "name": "Perfume Mermaid Kiss x Dani Duke",
+      "brandId": "dani-duke",
+      "categoryId": "corporal",
+      "size": "",
+      "price": 0,
+      "badge": "Edición especial",
+      "inStock": true,
+      "image": "assets/products/dani-duke-mermaid-kiss.webp"
+    },
+    {
+      "id": "SM-CH-010",
+      "name": "Shampoo de Miel Click Hair",
+      "brandId": "click-hair",
+      "categoryId": "capilar",
+      "size": "",
+      "price": 0,
+      "badge": "",
+      "inStock": true,
+      "image": "assets/products/click-hair-shampoo-miel.webp"
+    }
+  ]
+}
