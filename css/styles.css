@@ -831,4 +831,10 @@ a {
   .contact-inner {
     grid-template-columns: 1fr;
   }
+
+  .checkout-fields input.input-error {
+  border-color: var(--danger);
+  background: #fff8f7;
+  }
+
 }

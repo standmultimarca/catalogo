@@ -101,13 +101,15 @@ export class CartManager {
         };
       }
 
-      if (checkout.outsideMetroArea && !cc) {
-        return {
-          valid: false,
-          message: 'Indica tu Cédula / CC porque el envío es fuera del Área Metropolitana.'
-        };
+      if (checkout.outsideMetroArea) {
+        const ccDigits = cc.replace(/\D/g, '');
+        if (!cc || ccDigits.length < 5) {
+          return {
+            valid: false,
+            message: 'Ingresa una Cédula / CC válida (obligatoria fuera del Área Metropolitana).'
+          };
+        }
       }
-    }
 
     return { valid: true, message: '' };
   }

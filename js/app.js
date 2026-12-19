@@ -69,6 +69,11 @@ function syncDeliveryVisibility() {
   const needsCc = Boolean(isDelivery && els.outsideMetroArea?.checked);
   if (els.customerIdNumber) {
     els.customerIdNumber.classList.toggle('hidden', !needsCc);
+    els.customerIdNumber.required = needsCc;
+    if (!needsCc) {
+      els.customerIdNumber.value = '';
+      els.customerIdNumber.classList.remove('input-error');
+    }
   }
   if (els.checkoutError) {
     els.checkoutError.classList.add('hidden');
@@ -234,6 +239,18 @@ function renderCart() {
     return;
   }
 
+  els.customerIdNumber.classList.remove('input-error');
+  const validation = state.cart.validateCheckout(payload);
+  if (!validation.valid) {
+    els.checkoutError.textContent = validation.message;
+    els.checkoutError.classList.remove('hidden');
+    if (payload.outsideMetroArea && !payload.idNumber.trim()) {
+      els.customerIdNumber.classList.add('input-error');
+      els.customerIdNumber.focus();
+    }
+    return;
+  }  
+  
   els.sendWhatsAppBtn.disabled = false;
   els.cartItems.innerHTML = state.cart.items
     .map(
