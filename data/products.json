@@ -200,7 +200,7 @@
                          "brandId":  "accesorios",
                          "categoryId":  "accesorios",
                          "size":  "",
-                         "price":  0,
+                         "price":  5000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/accesorios/masajeador.jpg"
@@ -211,7 +211,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  38000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/00-anne.jpg"
@@ -222,7 +222,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  38000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/01-bella.jpg"
@@ -233,7 +233,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  38000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/01-katy.jpg"
@@ -244,7 +244,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  38000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/01-lily.jpg"
@@ -255,7 +255,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  38000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/01-melody.jpg"
@@ -266,7 +266,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  38000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/02-aurora.jpg"
@@ -277,7 +277,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  32000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/02-pop.jpg"
@@ -288,7 +288,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  32000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/02-taylor.jpg"
@@ -299,7 +299,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  38000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/03-dua.jpg"
@@ -310,7 +310,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/03-mulan.jpg"
@@ -321,7 +321,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/03-summer.jpg"
@@ -332,7 +332,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/03-zoe.jpg"
@@ -343,7 +343,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/04-bikini.jpg"
@@ -354,7 +354,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/04-jasmin.jpg"
@@ -365,7 +365,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/04-rose.jpg"
@@ -376,7 +376,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/04-selena.jpg"
@@ -387,7 +387,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/05-dance.jpg"
@@ -398,7 +398,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/05-pink.jpg"
@@ -409,7 +409,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/05-tiana.jpg"
@@ -420,7 +420,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/06-martini.jpg"
@@ -431,7 +431,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/07-sangria.jpg"
@@ -442,7 +442,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "Destacado",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/base.jpg"
@@ -453,7 +453,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/becca-06.jpg"
@@ -464,7 +464,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/carlota.jpg"
@@ -475,7 +475,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/cookie.jpg"
@@ -486,7 +486,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/corrector.jpg"
@@ -497,7 +497,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/cosmi.jpg"
@@ -508,7 +508,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/diva.jpg"
@@ -519,7 +519,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/dua-02.jpg"
@@ -530,7 +530,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/katy-04.jpg"
@@ -541,7 +541,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/kim.jpg"
@@ -552,7 +552,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/kitty-05.jpg"
@@ -563,7 +563,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/polvo-angel.jpg"
@@ -574,7 +574,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/polvo-diva.jpg"
@@ -585,7 +585,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/pomos.jpg"
@@ -596,7 +596,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/scarlette.jpg"
@@ -607,7 +607,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/selena-03.jpg"
@@ -618,7 +618,7 @@
                          "brandId":  "ani-k",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ani-k/taylor-01.jpg"
@@ -629,7 +629,7 @@
                          "brandId":  "anyeluz",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/anyeluz/acargan.jpg"
@@ -640,7 +640,7 @@
                          "brandId":  "anyeluz",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/anyeluz/acbanano.jpg"
@@ -651,7 +651,7 @@
                          "brandId":  "anyeluz",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/anyeluz/accebolla.jpg"
@@ -662,7 +662,7 @@
                          "brandId":  "anyeluz",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/anyeluz/acginseng.jpg"
@@ -673,7 +673,7 @@
                          "brandId":  "anyeluz",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/anyeluz/acromero.jpg"
@@ -684,7 +684,7 @@
                          "brandId":  "anyeluz",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/anyeluz/antiedad.jpg"
@@ -695,7 +695,7 @@
                          "brandId":  "anyeluz",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/anyeluz/masnutritiva.jpg"
@@ -706,7 +706,7 @@
                          "brandId":  "anyeluz",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/anyeluz/potencializador.jpg"
@@ -717,7 +717,7 @@
                          "brandId":  "anyeluz",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/anyeluz/shaloe.jpg"
@@ -728,7 +728,7 @@
                          "brandId":  "anyeluz",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/anyeluz/shbanano.jpg"
@@ -739,7 +739,7 @@
                          "brandId":  "anyeluz",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/anyeluz/shcebolla.jpg"
@@ -750,7 +750,7 @@
                          "brandId":  "anyeluz",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/anyeluz/shginseng.jpg"
@@ -761,7 +761,7 @@
                          "brandId":  "anyeluz",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/anyeluz/shromero.jpg"
@@ -772,7 +772,7 @@
                          "brandId":  "anyeluz",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/anyeluz/shseco.jpg"
@@ -783,7 +783,7 @@
                          "brandId":  "biosophia",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/biosophia/ac.jpg"
@@ -794,7 +794,7 @@
                          "brandId":  "biosophia",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/biosophia/sh.jpg"
@@ -805,7 +805,7 @@
                          "brandId":  "biosophia",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/biosophia/terapia.jpg"
@@ -816,7 +816,7 @@
                          "brandId":  "bloomshell",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/bloomshell/polvotraslu.jpg"
@@ -827,7 +827,7 @@
                          "brandId":  "bloomshell",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/bloomshell/rosa.jpg"
@@ -838,7 +838,7 @@
                          "brandId":  "brujeria",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/brujeria/hechizo.jpg"
@@ -849,7 +849,7 @@
                          "brandId":  "brujeria",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/brujeria/termopro.jpg"
@@ -860,7 +860,7 @@
                          "brandId":  "click-hair",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/click-hair/morado.jpg"
@@ -871,7 +871,7 @@
                          "brandId":  "complementos",
                          "categoryId":  "skin-care",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/complementos/curly.jpg"
@@ -882,7 +882,7 @@
                          "brandId":  "complementos",
                          "categoryId":  "skin-care",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/complementos/iceroller.jpg"
@@ -893,7 +893,7 @@
                          "brandId":  "electricos",
                          "categoryId":  "accesorios",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/electricos/cepillosecador.jpg"
@@ -904,7 +904,7 @@
                          "brandId":  "electricos",
                          "categoryId":  "accesorios",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/electricos/pronova.jpg"
@@ -915,7 +915,7 @@
                          "brandId":  "electricos",
                          "categoryId":  "accesorios",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/electricos/rizadora.jpg"
@@ -926,7 +926,7 @@
                          "brandId":  "fruto-salvaje",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/fruto-salvaje/chcamelia.jpg"
@@ -937,7 +937,7 @@
                          "brandId":  "girly",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/girly/haloe.jpg"
@@ -948,7 +948,7 @@
                          "brandId":  "girly",
                          "categoryId":  "maquillaje",
                          "size":  "10 g",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/girly/polvorosado10g.jpg"
@@ -959,7 +959,7 @@
                          "brandId":  "girly",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/girly/polvotras10g.jpg"
@@ -970,7 +970,7 @@
                          "brandId":  "jelly",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/jelly/tinta.jpg"
@@ -981,7 +981,7 @@
                          "brandId":  "kaba",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/kaba/aclarante.jpg"
@@ -992,7 +992,7 @@
                          "brandId":  "kaba",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/kaba/acondicionador.jpeg"
@@ -1003,7 +1003,7 @@
                          "brandId":  "kaba",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/kaba/arriesgada.jpeg"
@@ -1014,7 +1014,7 @@
                          "brandId":  "kaba",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/kaba/biomascarilla.jpeg"
@@ -1025,7 +1025,7 @@
                          "brandId":  "kaba",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/kaba/confidente.jpg"
@@ -1036,7 +1036,7 @@
                          "brandId":  "kaba",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/kaba/despigmentante.jpg"
@@ -1047,7 +1047,7 @@
                          "brandId":  "kaba",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/kaba/exitosa.jpg"
@@ -1058,7 +1058,7 @@
                          "brandId":  "kaba",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/kaba/pocima.jpg"
@@ -1069,7 +1069,7 @@
                          "brandId":  "kaba",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/kaba/poderosa.jpeg"
@@ -1080,7 +1080,7 @@
                          "brandId":  "kaba",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/kaba/repola.jpeg"
@@ -1091,7 +1091,7 @@
                          "brandId":  "kaba",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/kaba/shcebolla.jpeg"
@@ -1102,7 +1102,7 @@
                          "brandId":  "kaba",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/kaba/sonadora.jpeg"
@@ -1113,7 +1113,7 @@
                          "brandId":  "kaba",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/kaba/tonico.jpg"
@@ -1124,7 +1124,7 @@
                          "brandId":  "la-magia-de-avrill",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/la-magia-de-avrill/kitrepolarizador.jpg"
@@ -1135,7 +1135,7 @@
                          "brandId":  "lamour",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/lamour/polimero.jpg"
@@ -1146,7 +1146,7 @@
                          "brandId":  "la-receta",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/la-receta/anticaspa.jpg"
@@ -1157,7 +1157,7 @@
                          "brandId":  "la-receta",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/la-receta/exfoliante.jpg"
@@ -1168,7 +1168,7 @@
                          "brandId":  "la-receta",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/la-receta/puntas-cbd.jpg"
@@ -1179,7 +1179,7 @@
                          "brandId":  "lluvia-de-estrellas",
                          "categoryId":  "corporal",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/lluvia-de-estrellas/mantequilla.jpg"
@@ -1190,7 +1190,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/accebolla.jpg"
@@ -1201,7 +1201,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/acmanzanilla.jpg"
@@ -1212,7 +1212,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/acnina.jpg"
@@ -1223,7 +1223,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/acnino.jpg"
@@ -1234,7 +1234,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/acromero.jpg"
@@ -1245,7 +1245,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/arroz.jpg"
@@ -1256,7 +1256,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/cremapeinar.jpg"
@@ -1267,7 +1267,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/frutas.jpg"
@@ -1278,7 +1278,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/huevo.jpg"
@@ -1289,7 +1289,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/locion.jpg"
@@ -1300,7 +1300,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/shaloe.jpg"
@@ -1311,7 +1311,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/shanina.jpg"
@@ -1322,7 +1322,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/shkidnino.jpg"
@@ -1333,7 +1333,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/shmanzanillla.jpg"
@@ -1344,7 +1344,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/shromero.jpg"
@@ -1355,7 +1355,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/tonico.jpg"
@@ -1366,7 +1366,7 @@
                          "brandId":  "magia-natural",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/magia-natural/vitaminas.jpg"
@@ -1377,7 +1377,7 @@
                          "brandId":  "mariana-zapata",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/mariana-zapata/mascarilla.jpg"
@@ -1388,7 +1388,7 @@
                          "brandId":  "mawie",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/mawie/chocolate.jpg"
@@ -1399,7 +1399,7 @@
                          "brandId":  "mawie",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/mawie/dhcerwomen.jpg"
@@ -1410,7 +1410,7 @@
                          "brandId":  "mawie",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/mawie/mayonesa.jpg"
@@ -1421,7 +1421,7 @@
                          "brandId":  "miis-cosmetics",
                          "categoryId":  "facial",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/miis-cosmetics/boom.jpg"
@@ -1432,7 +1432,7 @@
                          "brandId":  "miis-cosmetics",
                          "categoryId":  "facial",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/miis-cosmetics/desmaquillante.jpg"
@@ -1443,7 +1443,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/acherbal.jpg"
@@ -1454,7 +1454,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/ampelixir.jpg"
@@ -1465,7 +1465,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/amprescate.jpg"
@@ -1476,7 +1476,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/bali.jpg"
@@ -1487,7 +1487,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/biorepolarizador.jpg"
@@ -1498,7 +1498,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/ceverde.jpg"
@@ -1509,7 +1509,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/con-color.jpg"
@@ -1520,7 +1520,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/cprosa.jpg"
@@ -1531,7 +1531,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/desgold.jpg"
@@ -1542,7 +1542,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/desmartina.jpg"
@@ -1553,7 +1553,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/destradicional.jpg"
@@ -1564,7 +1564,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/gold.jpg"
@@ -1575,7 +1575,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/gotas.jpg"
@@ -1586,7 +1586,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/hairwax.jpg"
@@ -1597,7 +1597,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/irresistible.jpg"
@@ -1608,7 +1608,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/lohidratante.jpg"
@@ -1619,7 +1619,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/majestuosa.jpg"
@@ -1630,7 +1630,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/martina.jpg"
@@ -1641,7 +1641,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/masherbal.jpg"
@@ -1652,7 +1652,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/masmultivitaminica.jpg"
@@ -1663,7 +1663,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/serumcorp.jpg"
@@ -1674,7 +1674,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/serumrevi.jpg"
@@ -1685,7 +1685,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/shemergencia.jpg"
@@ -1696,7 +1696,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/shherbal.jpg"
@@ -1707,7 +1707,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/shkids.jpg"
@@ -1718,7 +1718,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/shmagia.jpg"
@@ -1729,7 +1729,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/shultranutritivo.jpg"
@@ -1740,7 +1740,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/sincolor.jpg"
@@ -1751,7 +1751,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/sublime.jpg"
@@ -1762,7 +1762,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/tonicoherbal.jpg"
@@ -1773,7 +1773,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/trtemergencia.jpg"
@@ -1784,7 +1784,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "Destacado",
                          "inStock":  true,
                          "image":  "assets/products/milagros/trtfrutas.jpg"
@@ -1795,7 +1795,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/trtrizos.jpg"
@@ -1806,7 +1806,7 @@
                          "brandId":  "milagros",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/milagros/ttmagia.jpg"
@@ -1817,7 +1817,7 @@
                          "brandId":  "montoc",
                          "categoryId":  "skin-care",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/montoc/201.jpg"
@@ -1828,7 +1828,7 @@
                          "brandId":  "montoc",
                          "categoryId":  "skin-care",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/montoc/203.jpg"
@@ -1839,7 +1839,7 @@
                          "brandId":  "montoc",
                          "categoryId":  "skin-care",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/montoc/humide.jpg"
@@ -1850,7 +1850,7 @@
                          "brandId":  "montoc",
                          "categoryId":  "skin-care",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/montoc/niacinamida.jpg"
@@ -1861,7 +1861,7 @@
                          "brandId":  "natural-sant",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/natural-sant/cafe-120ml.jpg"
@@ -1872,7 +1872,7 @@
                          "brandId":  "natural-sant",
                          "categoryId":  "capilar",
                          "size":  "250 ml",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/natural-sant/cafe-250ml.jpg"
@@ -1883,7 +1883,7 @@
                          "brandId":  "natural-sant",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/natural-sant/coco.jpg"
@@ -1894,7 +1894,7 @@
                          "brandId":  "natural-sant",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/natural-sant/romero-250ml.jpg"
@@ -1905,7 +1905,7 @@
                          "brandId":  "natural-sant",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/natural-sant/shparacidas.jpg"
@@ -1916,7 +1916,7 @@
                          "brandId":  "natural-sant",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/natural-sant/tonico.jpg"
@@ -1927,7 +1927,7 @@
                          "brandId":  "natural-sant",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/natural-sant/trcebolla.jpg"
@@ -1938,7 +1938,7 @@
                          "brandId":  "natural-sant",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/natural-sant/trromero.jpg"
@@ -1949,7 +1949,7 @@
                          "brandId":  "natural-sant",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/natural-sant/viajero.jpg"
@@ -1960,7 +1960,7 @@
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ole/antihumedad.jpg"
@@ -1971,7 +1971,7 @@
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ole/cafe.jpg"
@@ -1982,7 +1982,7 @@
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ole/mixfrutas.jpg"
@@ -1993,7 +1993,7 @@
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ole/paris.jpg"
@@ -2004,7 +2004,7 @@
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ole/pulidor.jpg"
@@ -2015,7 +2015,7 @@
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ole/stick.jpg"
@@ -2026,7 +2026,7 @@
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ole/stickcolor.jpg"
@@ -2037,7 +2037,7 @@
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ole/termo.jpg"
@@ -2048,7 +2048,7 @@
                          "brandId":  "piel-de-oro",
                          "categoryId":  "corporal",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/piel-de-oro/dry.jpg"
@@ -2059,7 +2059,7 @@
                          "brandId":  "piel-de-oro",
                          "categoryId":  "corporal",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/piel-de-oro/exfo.jpg"
@@ -2070,7 +2070,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "Destacado",
                          "inStock":  true,
                          "image":  "assets/products/pocion/ancestral.jpg"
@@ -2081,7 +2081,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/bitme.jpg"
@@ -2092,7 +2092,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/boreal.jpg"
@@ -2103,7 +2103,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/dual.jpg"
@@ -2114,7 +2114,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/dutonic.jpg"
@@ -2125,7 +2125,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/espuma.jpg"
@@ -2136,7 +2136,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/leaveon.jpg"
@@ -2147,7 +2147,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/plex.jpg"
@@ -2158,7 +2158,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/praia.jpg"
@@ -2169,7 +2169,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/refillan.jpg"
@@ -2180,7 +2180,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/refillton.jpg"
@@ -2191,7 +2191,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/shcaida.jpg"
@@ -2202,7 +2202,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/shgrasa.jpg"
@@ -2213,7 +2213,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/shpocion.jpg"
@@ -2224,7 +2224,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/shtongole.jpg"
@@ -2235,7 +2235,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/tongolr.jpg"
@@ -2246,7 +2246,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/tonico.jpg"
@@ -2257,7 +2257,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/trpocion.jpg"
@@ -2268,7 +2268,7 @@
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pocion/trtongole.jpg"
@@ -2279,7 +2279,7 @@
                          "brandId":  "prosa",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/prosa/maxi.jpg"
@@ -2290,7 +2290,7 @@
                          "brandId":  "prosa",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/prosa/maxi-volumen.jpg"
@@ -2301,7 +2301,7 @@
                          "brandId":  "prosa",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/prosa/profesional.jpg"
@@ -2312,7 +2312,7 @@
                          "brandId":  "pyt",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/pyt/bye.jpg"
@@ -2323,7 +2323,7 @@
                          "brandId":  "rayitos",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/rayitos/_mg_9088.jpeg"
@@ -2334,7 +2334,7 @@
                          "brandId":  "rayitos",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/rayitos/_mg_9211.jpeg"
@@ -2345,7 +2345,7 @@
                          "brandId":  "rayitos",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/rayitos/_mg_9229.jpeg"
@@ -2356,7 +2356,7 @@
                          "brandId":  "rayitos",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/rayitos/_mg_9374.jpeg"
@@ -2367,7 +2367,7 @@
                          "brandId":  "rayitos",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/rayitos/rayito.jpg"
@@ -2378,7 +2378,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/1_8a20bfeb-313f-41db-b486-6614411a0c37.webp"
@@ -2389,7 +2389,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/1_b525c0fa-915b-444f-8ef5-b62368f4ec95.webp"
@@ -2400,7 +2400,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/1_f7a38011-e2c3-4a34-a50e-24690dda8bb6.webp"
@@ -2411,7 +2411,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/120ml.jpg"
@@ -2422,7 +2422,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/3_fcdecb7c-d0b5-4af9-b436-5412c78dbc18.webp"
@@ -2433,7 +2433,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/aji-1.webp"
@@ -2444,7 +2444,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/aji-2.webp"
@@ -2455,7 +2455,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/bomba-1.webp"
@@ -2466,7 +2466,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/bomba-3.webp"
@@ -2477,7 +2477,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/cebolla-2.webp"
@@ -2488,7 +2488,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/cebolla-rosada.webp"
@@ -2499,7 +2499,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "1 L",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/kera-1ltr.jpg"
@@ -2510,7 +2510,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/kit_keratina_litro_22.webp"
@@ -2521,7 +2521,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/mantequilla-1.webp"
@@ -2532,7 +2532,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/mantequilla-2.webp"
@@ -2543,7 +2543,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/plex-1.webp"
@@ -2554,7 +2554,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/plex-2.webp"
@@ -2565,7 +2565,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/prfritual.jpg"
@@ -2576,7 +2576,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/romero-1.webp"
@@ -2587,7 +2587,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/romero-2.webp"
@@ -2598,7 +2598,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/termo_mini_duo.webp"
@@ -2609,7 +2609,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/termo_mini_duo-2.webp"
@@ -2620,7 +2620,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/termo_rosa-1.webp"
@@ -2631,7 +2631,7 @@
                          "brandId":  "ritual-botanico",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ritual-botanico/termo_rosa-2.webp"
@@ -2642,7 +2642,7 @@
                          "brandId":  "rocio-de-oro",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/rocio-de-oro/cannabis.jpg"
@@ -2653,7 +2653,7 @@
                          "brandId":  "rocio-de-oro",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/rocio-de-oro/coco.jpg"
@@ -2664,7 +2664,7 @@
                          "brandId":  "rocio-de-oro",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/rocio-de-oro/masc.jpg"
@@ -2675,7 +2675,7 @@
                          "brandId":  "rocio-de-oro",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/rocio-de-oro/spray.jpg"
@@ -2686,7 +2686,7 @@
                          "brandId":  "ruby-rose",
                          "categoryId":  "facial",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ruby-rose/manzana.jpg"
@@ -2697,7 +2697,7 @@
                          "brandId":  "ruby-rose",
                          "categoryId":  "facial",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/ruby-rose/uva.jpg"
@@ -2708,7 +2708,7 @@
                          "brandId":  "schwarzkopf",
                          "categoryId":  "capilar",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/schwarzkopf/go2b.jpg"
@@ -2719,7 +2719,7 @@
                          "brandId":  "trendy",
                          "categoryId":  "skin-care",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/trendy/aloe.jpg"
@@ -2730,7 +2730,7 @@
                          "brandId":  "trendy",
                          "categoryId":  "skin-care",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/trendy/controlgrasa.jpg"
@@ -2741,7 +2741,7 @@
                          "brandId":  "trendy",
                          "categoryId":  "skin-care",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/trendy/espuma.jpg"
@@ -2752,7 +2752,7 @@
                          "brandId":  "trendy",
                          "categoryId":  "skin-care",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/trendy/hidratante.jpg"
@@ -2763,7 +2763,7 @@
                          "brandId":  "trendy",
                          "categoryId":  "skin-care",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/trendy/niacinamida.jpg"
@@ -2774,7 +2774,7 @@
                          "brandId":  "trendy",
                          "categoryId":  "skin-care",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/trendy/polvo.jpg"
@@ -2785,7 +2785,7 @@
                          "brandId":  "trendy",
                          "categoryId":  "skin-care",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/trendy/protector-sola.jpg"
@@ -2796,7 +2796,7 @@
                          "brandId":  "vive-beuty",
                          "categoryId":  "corporal",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/vive-beuty/golden.jpg"
@@ -2807,7 +2807,7 @@
                          "brandId":  "vive-beuty",
                          "categoryId":  "corporal",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/vive-beuty/lirioblanco.jpg"
@@ -2818,7 +2818,7 @@
                          "brandId":  "vive-beuty",
                          "categoryId":  "corporal",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/vive-beuty/secretodorado.jpg"
@@ -2829,7 +2829,7 @@
                          "brandId":  "vive-beuty",
                          "categoryId":  "corporal",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/vive-beuty/suenocelestial.jpg"
@@ -2840,7 +2840,7 @@
                          "brandId":  "zamia",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/zamia/aclarante.jpg"
@@ -2851,7 +2851,7 @@
                          "brandId":  "zamia",
                          "categoryId":  "maquillaje",
                          "size":  "",
-                         "price":  0,
+                         "price":  10000,
                          "badge":  "",
                          "inStock":  true,
                          "image":  "assets/products/zamia/pink-velvet.jpg"
