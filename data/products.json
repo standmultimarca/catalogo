@@ -13,7 +13,7 @@
                     "minItems": 0,
                     "minSubtotal": 250000,
                     "badgeText": "Promo 4+ productos",
-                    "description": "Por compras desde 4 productos y $250.000 elige obsequio: cosmetiquera, termo o llavero."
+                    "description": "Por compras desde 4 productos mayor o igual a $250.000 elige obsequio: cosmetiquera, termo o llavero."
                   },
                   "shippingNote":  "Envíos a todo el paí­s, pago seguro, cambios y devoluciones.",
                   "priceGuarantee":  "Precios oficiales garantizados."
