@@ -41,7 +41,7 @@
                    },
                    {
                        "id":  "brujeria",
-                       "name":  "BrujerÃ­a"
+                       "name":  "Brujerí­a"
                    },
                    {
                        "id":  "click-hair",
@@ -53,7 +53,7 @@
                    },
                    {
                        "id":  "electricos",
-                       "name":  "ElÃ©ctricos"
+                       "name":  "Electricos"
                    },
                    {
                        "id":  "fruto-salvaje",
@@ -77,7 +77,7 @@
                    },
                    {
                        "id":  "pocion",
-                       "name":  "La PociÃ³n"
+                       "name":  "La Poción"
                    },
                    {
                        "id":  "la-receta",
@@ -121,7 +121,7 @@
                    },
                    {
                        "id":  "ole",
-                       "name":  "OlÃ©"
+                       "name":  "Olé"
                    },
                    {
                        "id":  "piel-de-oro",
@@ -141,11 +141,11 @@
                    },
                    {
                        "id":  "ritual-botanico",
-                       "name":  "Ritual BotÃ¡nico"
+                       "name":  "Ritual Botánico"
                    },
                    {
                        "id":  "rocio-de-oro",
-                       "name":  "RocÃ­o de Oro"
+                       "name":  "Rocío de Oro"
                    },
                    {
                        "id":  "ruby-rose",
@@ -191,7 +191,7 @@
                        },
                        {
                            "id":  "accesorios",
-                           "name":  "Accesorios y ElÃ©ctricos"
+                           "name":  "Accesorios y Electricos"
                        }
                    ],
     "products":  [
