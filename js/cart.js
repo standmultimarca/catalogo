@@ -62,13 +62,8 @@ export class CartManager {
     const rule = this.store.promoRule;
     if (!rule?.enabled) return false;
 
-    const minItems = rule.minItems || 4;
     const minSubtotal = rule.minSubtotal || 250000;
-
-    return (
-      this.getTotalItems() >= minItems &&
-      this.getSubtotal() >= minSubtotal
-    );
+    return this.getSubtotal() >= minSubtotal;
   }
 
   formatCOP(value) {
@@ -110,6 +105,7 @@ export class CartManager {
           };
         }
       }
+    }
 
     return { valid: true, message: '' };
   }
@@ -136,7 +132,7 @@ export class CartManager {
 
     if (this.qualifiesForPromo()) {
       const giftText = checkout.giftChoice ? ` (Preferencia: ${checkout.giftChoice})` : '';
-      lines.push(`*Promo 4+:* Aplica obsequio${giftText}`);
+      lines.push(`*Obsequio ($250.000+):* Aplica${giftText}`);
     }
 
     lines.push('');

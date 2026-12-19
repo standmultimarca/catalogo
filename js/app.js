@@ -196,61 +196,31 @@ function renderProducts() {
 function renderCart() {
   const totalUnits = state.cart.getTotalItems();
   const subtotal = state.cart.getSubtotal();
-  const rule = state.data.store.promoRule || {};
-  const minItems = rule.minItems || 4;
-  const minSubtotal = rule.minSubtotal || 250000;
-
-  const missingItems = Math.max(0, minItems - totalUnits);
+  const minSubtotal = state.data.store.promoRule?.minSubtotal || 250000;
   const missingSubtotal = Math.max(0, minSubtotal - subtotal);
-
-  const itemsProgress = Math.min(100, (totalUnits / minItems) * 100);
-  const subtotalProgress = Math.min(100, (subtotal / minSubtotal) * 100);
-  const progress = Math.min(itemsProgress, subtotalProgress);
+  const progress = Math.min(100, (subtotal / minSubtotal) * 100);
 
   els.cartBadge.textContent = String(totalUnits);
   els.cartTotalUnits.textContent = String(totalUnits);
   els.cartSubtotal.textContent = subtotal > 0 ? state.cart.formatCOP(subtotal) : 'Por confirmar';
   els.promoProgressBar.style.width = `${progress}%`;
 
-  // Solo afecta el mensaje y el selector de obsequio
   if (state.cart.qualifiesForPromo()) {
-    els.promoMeterText.textContent = '¡Promo 4+ desbloqueada! Elige tu obsequio abajo 🎁';
+    els.promoMeterText.textContent = '¡Obsequio desbloqueado! Elige tu obsequio abajo 🎁';
     els.giftChoice.classList.remove('hidden');
   } else {
     els.giftChoice.classList.add('hidden');
     els.giftChoice.value = '';
-
-    if (missingItems > 0 && missingSubtotal > 0) {
-      els.promoMeterText.textContent =
-        `Te faltan ${missingItems} producto${missingItems === 1 ? '' : 's'} y ${state.cart.formatCOP(missingSubtotal)} para el obsequio 🎁`;
-    } else if (missingItems > 0) {
-      els.promoMeterText.textContent =
-        `Te falta${missingItems === 1 ? '' : 'n'} ${missingItems} producto${missingItems === 1 ? '' : 's'} más para el obsequio 🎁`;
-    } else {
-      els.promoMeterText.textContent =
-        `Te faltan ${state.cart.formatCOP(missingSubtotal)} para desbloquear tu obsequio 🎁`;
-    }
+    els.promoMeterText.textContent =
+      `Te faltan ${state.cart.formatCOP(missingSubtotal)} para desbloquear tu obsequio 🎁`;
   }
 
-  // Habilitar o deshabilitar el botón según si hay productos (sin importar el valor)
   if (state.cart.items.length === 0) {
     els.cartItems.innerHTML = `<p class="cart-empty">Tu carrito está vacío.<br/>Agrega tus productos favoritos para armar tu pedido.</p>`;
     els.sendWhatsAppBtn.disabled = true;
     return;
   }
 
-  els.customerIdNumber.classList.remove('input-error');
-  const validation = state.cart.validateCheckout(payload);
-  if (!validation.valid) {
-    els.checkoutError.textContent = validation.message;
-    els.checkoutError.classList.remove('hidden');
-    if (payload.outsideMetroArea && !payload.idNumber.trim()) {
-      els.customerIdNumber.classList.add('input-error');
-      els.customerIdNumber.focus();
-    }
-    return;
-  }  
-  
   els.sendWhatsAppBtn.disabled = false;
   els.cartItems.innerHTML = state.cart.items
     .map(
@@ -337,10 +307,14 @@ function bindEvents() {
     renderCart();
   });
 
-  document.querySelectorAll('input[name="deliveryMode"]').forEach((radio) => {
-    radio.addEventListener('change', syncDeliveryVisibility);
-  });
-  els.outsideMetroArea.addEventListener('change', syncDeliveryVisibility);
+  const checkoutBox = document.querySelector('.checkout-fields');
+  if (checkoutBox) {
+    checkoutBox.addEventListener('change', (e) => {
+      if (e.target.matches('input[name="deliveryMode"], #outsideMetroArea')) {
+        syncDeliveryVisibility();
+      }
+    });
+  }
 
   els.openCartBtn.addEventListener('click', openCart);
   els.closeCartBtn.addEventListener('click', closeCart);
@@ -366,10 +340,15 @@ function bindEvents() {
       giftChoice: els.giftChoice.value
     };
 
+    els.customerIdNumber.classList.remove('input-error');
     const validation = state.cart.validateCheckout(payload);
     if (!validation.valid) {
       els.checkoutError.textContent = validation.message;
       els.checkoutError.classList.remove('hidden');
+      if (payload.outsideMetroArea && !payload.idNumber.trim()) {
+        els.customerIdNumber.classList.add('input-error');
+        els.customerIdNumber.focus();
+      }
       return;
     }
 
@@ -384,7 +363,7 @@ async function init() {
   els.currentYear.textContent = new Date().getFullYear();
 
   try {
-    const response = await fetch('data/products.json');
+    const response = await fetch(`data/products.json?v=${Date.now()}`, { cache: 'no-store' });
     if (!response.ok) throw new Error('No se pudo cargar data/products.json');
     state.data = await response.json();
     state.cart = new CartManager(state.data.store);
