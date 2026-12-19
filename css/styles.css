@@ -4,8 +4,10 @@
   --surface-soft: #f5efe7;
   --text: #221d1a;
   --text-muted: #6e625b;
-  --accent: #8c6a4a;
-  --accent-dark: #6f5237;
+  --brand-sm: #b36d78;       /* tono SM de Logo SM.png */
+  --brand-sm-dark: #8f515b;  /* hover / activo con mejor contraste */
+  --accent: #b36d78;
+  --accent-dark: #8f515b;
   --border: #e8ded3;
   --whatsapp: #1f8a4c;
   --whatsapp-dark: #186f3c;
@@ -123,7 +125,7 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: var(--text);
+  background: var(--brand-sm);
   color: #fff;
   border: none;
   border-radius: 999px;
@@ -136,13 +138,13 @@ a {
 }
 
 .cart-trigger:hover {
-  background: var(--accent-dark);
+  background: var(--brand-sm-dark);
   transform: translateY(-1px);
 }
 
 .cart-badge {
   background: #fff;
-  color: var(--text);
+  color: var(--brand-sm-dark);
   min-width: 22px;
   height: 22px;
   border-radius: 999px;
@@ -212,22 +214,22 @@ a {
 }
 
 .btn-primary {
-  background: var(--text);
+  background: var(--brand-sm);
   color: #fff;
 }
 
 .btn-primary:hover {
-  background: var(--accent-dark);
+  background: var(--brand-sm-dark);
 }
 
 .btn-outline {
   background: transparent;
-  color: var(--text);
-  border-color: var(--text);
+  color: var(--brand-sm-dark);
+  border-color: var(--brand-sm);
 }
 
 .btn-outline:hover {
-  background: var(--text);
+  background: var(--brand-sm);
   color: #fff;
 }
 
@@ -372,8 +374,8 @@ a {
 }
 
 .chip.active {
-  background: var(--text);
-  border-color: var(--text);
+  background: var(--brand-sm);
+  border-color: var(--brand-sm);
   color: #fff;
 }
 
@@ -485,7 +487,7 @@ a {
 }
 
 .add-btn {
-  background: var(--text);
+  background: var(--brand-sm);
   color: #fff;
   border: none;
   border-radius: 999px;
@@ -498,7 +500,7 @@ a {
 }
 
 .add-btn:hover {
-  background: var(--accent);
+  background: var(--brand-sm-dark);
 }
 
 /* Estado vacío */
@@ -734,6 +736,11 @@ a {
   margin-bottom: 0.9rem;
 }
 
+.checkout-fields input.input-error {
+  border-color: var(--danger);
+  background: #fff8f7;
+}
+
 .delivery-mode-group {
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
@@ -831,10 +838,4 @@ a {
   .contact-inner {
     grid-template-columns: 1fr;
   }
-
-  .checkout-fields input.input-error {
-  border-color: var(--danger);
-  background: #fff8f7;
-  }
-
 }
