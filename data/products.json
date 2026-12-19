@@ -1,111 +1,2860 @@
 {
-  "store": {
-    "name": "Stand Multimarca",
-    "handle": "@standmultimarca",
-    "sourceCatalogUrl": "https://tienda.treinta.co/standmultimarca",
-    "whatsappNumber": "573007120384",
-    "email": "standmultimarca@gmail.com",
-    "address": "Cr 74 #109-17, Medellín, Colombia",
-    "currency": "COP",
-    "loyaltyProgram": "Club Puntos Multimarca",
-    "promoRule": {
-      "enabled": true,
-      "minItems": 4,
-      "badgeText": "Promo 4+ productos",
-      "description": "Por compras desde 4 productos elige obsequio: cosmetiquera, termo o llavero."
-    },
-    "shippingNote": "Envíos a todo el país, pago seguro y cambios y devoluciones.",
-    "priceGuarantee": "Precios oficiales garantizados."
-  },
-  "brands": [
-    { "id": "accesorios", "name": "Accesorios" },
-    { "id": "ani-k", "name": "Ani-K" },
-    { "id": "anyeluz", "name": "Anyeluz" },
-    { "id": "biosophia", "name": "Biosophia" },
-    { "id": "bloomshell", "name": "Bloomshell" },
-    { "id": "brujeria", "name": "Brujería" },
-    { "id": "click-hair", "name": "Click Hair" },
-    { "id": "complementos", "name": "Complementos" },
-    { "id": "electricos", "name": "Eléctricos" },
-    { "id": "fruto-salvaje", "name": "Fruto Salvaje" },
-    { "id": "girly", "name": "Girly" },
-    { "id": "jelly", "name": "Jelly" },
-    { "id": "kaba", "name": "Kaba" },
-    { "id": "la-magia-de-avrill", "name": "La Magia de Avrill" },
-    { "id": "la-receta", "name": "La Receta" },
-    { "id": "lamour", "name": "Lamour" },
-    { "id": "lluvia-de-estrellas", "name": "Lluvia de Estrellas" },
-    { "id": "magia-natural", "name": "Magia Natural" },
-    { "id": "mariana-zapata", "name": "Mariana Zapata" },
-    { "id": "mawie", "name": "Mawie" },
-    { "id": "miis-cosmetics", "name": "Miis Cosmetics" },
-    { "id": "milagros", "name": "Milagros" },
-    { "id": "montoc", "name": "Montoc" },
-    { "id": "natural-sant", "name": "Natural Sant" },
-    { "id": "ole", "name": "Olé" },
-    { "id": "piel-de-oro", "name": "Piel de Oro" },
-    { "id": "pocion", "name": "La Poción" },
-    { "id": "prosa", "name": "Prosa" },
-    { "id": "pyt", "name": "PYT" },
-    { "id": "rayitos", "name": "Rayitos" },
-    { "id": "ritual-botanico", "name": "Ritual Botánico" },
-    { "id": "rocio-de-oro", "name": "Rocío de Oro" },
-    { "id": "ruby-rose", "name": "Ruby Rose" },
-    { "id": "schwarzkopf", "name": "Schwarzkopf" },
-    { "id": "trendy", "name": "Trendy" },
-    { "id": "vive-beuty", "name": "Vive Beuty" },
-    { "id": "zamia", "name": "Zamia" }
-  ],
-  "categories": [
-    { "id": "capilar", "name": "Capilar" },
-    { "id": "corporal", "name": "Corporal" },
-    { "id": "facial", "name": "Facial" },
-    { "id": "maquillaje", "name": "Maquillaje" },
-    { "id": "skin-care", "name": "Skin Care" },
-    { "id": "accesorios", "name": "Accesorios y Eléctricos" }
-  ],
-  "products": [
-    { "id": "SM-AC-001", "name": "Masajeador", "brandId": "accesorios", "categoryId": "accesorios", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/accesorios/masajeador.jpg" },
-    { "id": "SM-AK-001", "name": "Base Ani-K", "brandId": "ani-k", "categoryId": "maquillaje", "size": "", "price": 0, "badge": "Destacado", "inStock": true, "image": "assets/products/ani-k/base.jpg" },
-    { "id": "SM-AK-002", "name": "Corrector Ani-K", "brandId": "ani-k", "categoryId": "maquillaje", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/ani-k/corrector.jpg" },
-    { "id": "SM-AK-003", "name": "Polvo Ángel Ani-K", "brandId": "ani-k", "categoryId": "maquillaje", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/ani-k/polvo-angel.jpg" },
-    { "id": "SM-AY-001", "name": "Shampoo Romero Anyeluz", "brandId": "anyeluz", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/anyeluz/shromero.jpg" },
-    { "id": "SM-AY-002", "name": "Acondicionador Romero Anyeluz", "brandId": "anyeluz", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/anyeluz/acromero.jpg" },
-    { "id": "SM-BS-001", "name": "Terapia Biosophia", "brandId": "biosophia", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/biosophia/terapia.jpg" },
-    { "id": "SM-BL-001", "name": "Polvo Traslúcido Bloomshell", "brandId": "bloomshell", "categoryId": "maquillaje", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/bloomshell/polvotraslu.jpg" },
-    { "id": "SM-BR-001", "name": "Termoprotector Brujería", "brandId": "brujeria", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/brujeria/termopro.jpg" },
-    { "id": "SM-CH-001", "name": "Línea Morada Click Hair", "brandId": "click-hair", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/click-hair/morado.jpg" },
-    { "id": "SM-CP-001", "name": "Ice Roller", "brandId": "complementos", "categoryId": "skin-care", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/complementos/iceroller.jpg" },
-    { "id": "SM-EL-001", "name": "Cepillo Secador", "brandId": "electricos", "categoryId": "accesorios", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/electricos/cepillosecador.jpg" },
-    { "id": "SM-FS-001", "name": "Camelia Fruto Salvaje", "brandId": "fruto-salvaje", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/fruto-salvaje/chcamelia.jpg" },
-    { "id": "SM-GR-001", "name": "Polvo Rosado 10g Girly", "brandId": "girly", "categoryId": "maquillaje", "size": "10 g", "price": 0, "badge": "", "inStock": true, "image": "assets/products/girly/polvorosado10g.jpg" },
-    { "id": "SM-JL-001", "name": "Tinta Jelly", "brandId": "jelly", "categoryId": "maquillaje", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/jelly/tinta.jpg" },
-    { "id": "SM-KB-001", "name": "Biomascarilla Kaba", "brandId": "kaba", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/kaba/biomascarilla.jpeg" },
-    { "id": "SM-KB-002", "name": "Tónico Kaba", "brandId": "kaba", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/kaba/tonico.jpg" },
-    { "id": "SM-MA-001", "name": "Kit Repolarizador La Magia de Avrill", "brandId": "la-magia-de-avrill", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/la-magia-de-avrill/kitrepolarizador.jpg" },
-    { "id": "SM-LR-001", "name": "Exfoliante La Receta", "brandId": "la-receta", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/la-receta/exfoliante.jpg" },
-    { "id": "SM-LM-001", "name": "Polímero Lamour", "brandId": "lamour", "categoryId": "maquillaje", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/lamour/polimero.jpg" },
-    { "id": "SM-LE-001", "name": "Mantequilla Lluvia de Estrellas", "brandId": "lluvia-de-estrellas", "categoryId": "corporal", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/lluvia-de-estrellas/mantequilla.jpg" },
-    { "id": "SM-MN-001", "name": "Crema de Peinar Magia Natural", "brandId": "magia-natural", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/magia-natural/cremapeinar.jpg" },
-    { "id": "SM-MZ-001", "name": "Mascarilla Mariana Zapata", "brandId": "mariana-zapata", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/mariana-zapata/mascarilla.jpg" },
-    { "id": "SM-MW-001", "name": "Chocolate Mawie", "brandId": "mawie", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/mawie/chocolate.jpg" },
-    { "id": "SM-MC-001", "name": "Desmaquillante Miis Cosmetics", "brandId": "miis-cosmetics", "categoryId": "facial", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/miis-cosmetics/desmaquillante.jpg" },
-    { "id": "SM-ML-001", "name": "Tratamiento Frutas Milagros", "brandId": "milagros", "categoryId": "capilar", "size": "", "price": 0, "badge": "Destacado", "inStock": true, "image": "assets/products/milagros/trtfrutas.jpg" },
-    { "id": "SM-ML-002", "name": "Gotas Mágicas Milagros", "brandId": "milagros", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/milagros/gotas.jpg" },
-    { "id": "SM-MT-001", "name": "Niacinamida Montoc", "brandId": "montoc", "categoryId": "skin-care", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/montoc/niacinamida.jpg" },
-    { "id": "SM-NS-001", "name": "Café 250ml Natural Sant", "brandId": "natural-sant", "categoryId": "capilar", "size": "250 ml", "price": 0, "badge": "", "inStock": true, "image": "assets/products/natural-sant/cafe-250ml.jpg" },
-    { "id": "SM-OL-001", "name": "Antihumedad Olé", "brandId": "ole", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/ole/antihumedad.jpg" },
-    { "id": "SM-PO-001", "name": "Exfoliante Piel de Oro", "brandId": "piel-de-oro", "categoryId": "corporal", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/piel-de-oro/exfo.jpg" },
-    { "id": "SM-PC-001", "name": "Ancestral La Poción", "brandId": "pocion", "categoryId": "capilar", "size": "", "price": 0, "badge": "Destacado", "inStock": true, "image": "assets/products/pocion/ancestral.jpg" },
-    { "id": "SM-PR-001", "name": "Pestañina Maxi-Volumen Prosa", "brandId": "prosa", "categoryId": "maquillaje", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/prosa/maxi-volumen.jpg" },
-    { "id": "SM-PY-001", "name": "Bye PYT", "brandId": "pyt", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/pyt/bye.jpg" },
-    { "id": "SM-RY-001", "name": "Rayito", "brandId": "rayitos", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/rayitos/rayito.jpg" },
-    { "id": "SM-RB-001", "name": "Keratina 1L Ritual Botánico", "brandId": "ritual-botanico", "categoryId": "capilar", "size": "1 L", "price": 0, "badge": "", "inStock": true, "image": "assets/products/ritual-botanico/kera-1ltr.jpg" },
-    { "id": "SM-RO-001", "name": "Spray Rocío de Oro", "brandId": "rocio-de-oro", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/rocio-de-oro/spray.jpg" },
-    { "id": "SM-RR-001", "name": "Uva Ruby Rose", "brandId": "ruby-rose", "categoryId": "facial", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/ruby-rose/uva.jpg" },
-    { "id": "SM-SK-001", "name": "Got2b Schwarzkopf", "brandId": "schwarzkopf", "categoryId": "capilar", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/schwarzkopf/go2b.jpg" },
-    { "id": "SM-TR-001", "name": "Hidratante Trendy", "brandId": "trendy", "categoryId": "skin-care", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/trendy/hidratante.jpg" },
-    { "id": "SM-VB-001", "name": "Golden Vive Beuty", "brandId": "vive-beuty", "categoryId": "corporal", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/vive-beuty/golden.jpg" },
-    { "id": "SM-ZM-001", "name": "Pink Velvet Zamia", "brandId": "zamia", "categoryId": "maquillaje", "size": "", "price": 0, "badge": "", "inStock": true, "image": "assets/products/zamia/pink-velvet.jpg" }
-  ]
+    "store":  {
+                  "name":  "Stand Multimarca",
+                  "handle":  "@standmultimarca",
+                  "sourceCatalogUrl":  "https://tienda.treinta.co/standmultimarca",
+                  "whatsappNumber":  "573007120384",
+                  "email":  "standmultimarca@gmail.com",
+                  "address":  "Cr 74 #109-17, MedellÃ­n, Colombia",
+                  "currency":  "COP",
+                  "loyaltyProgram":  "Club Puntos Multimarca",
+                  "promoRule":  {
+                                    "enabled":  true,
+                                    "minItems":  4,
+                                    "badgeText":  "Promo 4+ productos",
+                                    "description":  "Por compras desde 4 productos elige obsequio: cosmetiquera, termo o llavero."
+                                },
+                  "shippingNote":  "EnvÃ­os a todo el paÃ­s, pago seguro y cambios y devoluciones.",
+                  "priceGuarantee":  "Precios oficiales garantizados."
+              },
+    "brands":  [
+                   {
+                       "id":  "accesorios",
+                       "name":  "Accesorios"
+                   },
+                   {
+                       "id":  "ani-k",
+                       "name":  "Ani-K"
+                   },
+                   {
+                       "id":  "anyeluz",
+                       "name":  "Anyeluz"
+                   },
+                   {
+                       "id":  "biosophia",
+                       "name":  "Biosophia"
+                   },
+                   {
+                       "id":  "bloomshell",
+                       "name":  "Bloomshell"
+                   },
+                   {
+                       "id":  "brujeria",
+                       "name":  "BrujerÃ­a"
+                   },
+                   {
+                       "id":  "click-hair",
+                       "name":  "Click Hair"
+                   },
+                   {
+                       "id":  "complementos",
+                       "name":  "Complementos"
+                   },
+                   {
+                       "id":  "electricos",
+                       "name":  "ElÃ©ctricos"
+                   },
+                   {
+                       "id":  "fruto-salvaje",
+                       "name":  "Fruto Salvaje"
+                   },
+                   {
+                       "id":  "girly",
+                       "name":  "Girly"
+                   },
+                   {
+                       "id":  "jelly",
+                       "name":  "Jelly"
+                   },
+                   {
+                       "id":  "kaba",
+                       "name":  "Kaba"
+                   },
+                   {
+                       "id":  "la-magia-de-avrill",
+                       "name":  "La Magia de Avrill"
+                   },
+                   {
+                       "id":  "pocion",
+                       "name":  "La PociÃ³n"
+                   },
+                   {
+                       "id":  "la-receta",
+                       "name":  "La Receta"
+                   },
+                   {
+                       "id":  "lamour",
+                       "name":  "Lamour"
+                   },
+                   {
+                       "id":  "lluvia-de-estrellas",
+                       "name":  "Lluvia de Estrellas"
+                   },
+                   {
+                       "id":  "magia-natural",
+                       "name":  "Magia Natural"
+                   },
+                   {
+                       "id":  "mariana-zapata",
+                       "name":  "Mariana Zapata"
+                   },
+                   {
+                       "id":  "mawie",
+                       "name":  "Mawie"
+                   },
+                   {
+                       "id":  "miis-cosmetics",
+                       "name":  "Miis Cosmetics"
+                   },
+                   {
+                       "id":  "milagros",
+                       "name":  "Milagros"
+                   },
+                   {
+                       "id":  "montoc",
+                       "name":  "Montoc"
+                   },
+                   {
+                       "id":  "natural-sant",
+                       "name":  "Natural Sant"
+                   },
+                   {
+                       "id":  "ole",
+                       "name":  "OlÃ©"
+                   },
+                   {
+                       "id":  "piel-de-oro",
+                       "name":  "Piel de Oro"
+                   },
+                   {
+                       "id":  "prosa",
+                       "name":  "Prosa"
+                   },
+                   {
+                       "id":  "pyt",
+                       "name":  "PYT"
+                   },
+                   {
+                       "id":  "rayitos",
+                       "name":  "Rayitos"
+                   },
+                   {
+                       "id":  "ritual-botanico",
+                       "name":  "Ritual BotÃ¡nico"
+                   },
+                   {
+                       "id":  "rocio-de-oro",
+                       "name":  "RocÃ­o de Oro"
+                   },
+                   {
+                       "id":  "ruby-rose",
+                       "name":  "Ruby Rose"
+                   },
+                   {
+                       "id":  "schwarzkopf",
+                       "name":  "Schwarzkopf"
+                   },
+                   {
+                       "id":  "trendy",
+                       "name":  "Trendy"
+                   },
+                   {
+                       "id":  "vive-beuty",
+                       "name":  "Vive Beuty"
+                   },
+                   {
+                       "id":  "zamia",
+                       "name":  "Zamia"
+                   }
+               ],
+    "categories":  [
+                       {
+                           "id":  "capilar",
+                           "name":  "Capilar"
+                       },
+                       {
+                           "id":  "corporal",
+                           "name":  "Corporal"
+                       },
+                       {
+                           "id":  "facial",
+                           "name":  "Facial"
+                       },
+                       {
+                           "id":  "maquillaje",
+                           "name":  "Maquillaje"
+                       },
+                       {
+                           "id":  "skin-care",
+                           "name":  "Skin Care"
+                       },
+                       {
+                           "id":  "accesorios",
+                           "name":  "Accesorios y ElÃ©ctricos"
+                       }
+                   ],
+    "products":  [
+                     {
+                         "id":  "SM-AC-001",
+                         "name":  "Masajeador",
+                         "brandId":  "accesorios",
+                         "categoryId":  "accesorios",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/accesorios/masajeador.jpg"
+                     },
+                     {
+                         "id":  "ANI-001",
+                         "name":  "00 Anne Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/00-anne.jpg"
+                     },
+                     {
+                         "id":  "ANI-002",
+                         "name":  "01 Bella Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/01-bella.jpg"
+                     },
+                     {
+                         "id":  "ANI-003",
+                         "name":  "01 Katy Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/01-katy.jpg"
+                     },
+                     {
+                         "id":  "ANI-004",
+                         "name":  "01 Lily Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/01-lily.jpg"
+                     },
+                     {
+                         "id":  "ANI-005",
+                         "name":  "01 Melody Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/01-melody.jpg"
+                     },
+                     {
+                         "id":  "ANI-006",
+                         "name":  "02 Aurora Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/02-aurora.jpg"
+                     },
+                     {
+                         "id":  "ANI-007",
+                         "name":  "02 Pop Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/02-pop.jpg"
+                     },
+                     {
+                         "id":  "ANI-008",
+                         "name":  "02 Taylor Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/02-taylor.jpg"
+                     },
+                     {
+                         "id":  "ANI-009",
+                         "name":  "03 Dua Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/03-dua.jpg"
+                     },
+                     {
+                         "id":  "ANI-010",
+                         "name":  "03 Mulan Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/03-mulan.jpg"
+                     },
+                     {
+                         "id":  "ANI-011",
+                         "name":  "03 Summer Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/03-summer.jpg"
+                     },
+                     {
+                         "id":  "ANI-012",
+                         "name":  "03 Zoe Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/03-zoe.jpg"
+                     },
+                     {
+                         "id":  "ANI-013",
+                         "name":  "04 Bikini Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/04-bikini.jpg"
+                     },
+                     {
+                         "id":  "ANI-014",
+                         "name":  "04 Jasmin Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/04-jasmin.jpg"
+                     },
+                     {
+                         "id":  "ANI-015",
+                         "name":  "04 Rose Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/04-rose.jpg"
+                     },
+                     {
+                         "id":  "ANI-016",
+                         "name":  "04 Selena Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/04-selena.jpg"
+                     },
+                     {
+                         "id":  "ANI-017",
+                         "name":  "05 Dance Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/05-dance.jpg"
+                     },
+                     {
+                         "id":  "ANI-018",
+                         "name":  "05 Pink Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/05-pink.jpg"
+                     },
+                     {
+                         "id":  "ANI-019",
+                         "name":  "05 Tiana Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/05-tiana.jpg"
+                     },
+                     {
+                         "id":  "ANI-020",
+                         "name":  "06 Martini Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/06-martini.jpg"
+                     },
+                     {
+                         "id":  "ANI-021",
+                         "name":  "07 Sangria Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/07-sangria.jpg"
+                     },
+                     {
+                         "id":  "SM-AK-001",
+                         "name":  "Base Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "Destacado",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/base.jpg"
+                     },
+                     {
+                         "id":  "ANI-023",
+                         "name":  "Becca 06 Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/becca-06.jpg"
+                     },
+                     {
+                         "id":  "ANI-024",
+                         "name":  "Carlota Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/carlota.jpg"
+                     },
+                     {
+                         "id":  "ANI-025",
+                         "name":  "Cookie Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/cookie.jpg"
+                     },
+                     {
+                         "id":  "SM-AK-002",
+                         "name":  "Corrector Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/corrector.jpg"
+                     },
+                     {
+                         "id":  "ANI-027",
+                         "name":  "Cosmi Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/cosmi.jpg"
+                     },
+                     {
+                         "id":  "ANI-028",
+                         "name":  "Diva Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/diva.jpg"
+                     },
+                     {
+                         "id":  "ANI-029",
+                         "name":  "Dua 02 Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/dua-02.jpg"
+                     },
+                     {
+                         "id":  "ANI-030",
+                         "name":  "Katy 04 Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/katy-04.jpg"
+                     },
+                     {
+                         "id":  "ANI-031",
+                         "name":  "Kim Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/kim.jpg"
+                     },
+                     {
+                         "id":  "ANI-032",
+                         "name":  "Kitty 05 Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/kitty-05.jpg"
+                     },
+                     {
+                         "id":  "SM-AK-003",
+                         "name":  "Polvo Ángel Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/polvo-angel.jpg"
+                     },
+                     {
+                         "id":  "ANI-034",
+                         "name":  "Polvo Diva Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/polvo-diva.jpg"
+                     },
+                     {
+                         "id":  "ANI-035",
+                         "name":  "Pomos Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/pomos.jpg"
+                     },
+                     {
+                         "id":  "ANI-036",
+                         "name":  "Scarlette Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/scarlette.jpg"
+                     },
+                     {
+                         "id":  "ANI-037",
+                         "name":  "Selena 03 Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/selena-03.jpg"
+                     },
+                     {
+                         "id":  "ANI-038",
+                         "name":  "Taylor 01 Ani-K",
+                         "brandId":  "ani-k",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ani-k/taylor-01.jpg"
+                     },
+                     {
+                         "id":  "ANY-001",
+                         "name":  "Acargan Anyeluz",
+                         "brandId":  "anyeluz",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/anyeluz/acargan.jpg"
+                     },
+                     {
+                         "id":  "ANY-002",
+                         "name":  "Acbanano Anyeluz",
+                         "brandId":  "anyeluz",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/anyeluz/acbanano.jpg"
+                     },
+                     {
+                         "id":  "ANY-003",
+                         "name":  "Accebolla Anyeluz",
+                         "brandId":  "anyeluz",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/anyeluz/accebolla.jpg"
+                     },
+                     {
+                         "id":  "ANY-004",
+                         "name":  "Acginseng Anyeluz",
+                         "brandId":  "anyeluz",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/anyeluz/acginseng.jpg"
+                     },
+                     {
+                         "id":  "SM-AY-002",
+                         "name":  "Acondicionador Romero Anyeluz",
+                         "brandId":  "anyeluz",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/anyeluz/acromero.jpg"
+                     },
+                     {
+                         "id":  "ANY-006",
+                         "name":  "Antiedad Anyeluz",
+                         "brandId":  "anyeluz",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/anyeluz/antiedad.jpg"
+                     },
+                     {
+                         "id":  "ANY-007",
+                         "name":  "Masnutritiva Anyeluz",
+                         "brandId":  "anyeluz",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/anyeluz/masnutritiva.jpg"
+                     },
+                     {
+                         "id":  "ANY-008",
+                         "name":  "Potencializador Anyeluz",
+                         "brandId":  "anyeluz",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/anyeluz/potencializador.jpg"
+                     },
+                     {
+                         "id":  "ANY-009",
+                         "name":  "Shaloe Anyeluz",
+                         "brandId":  "anyeluz",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/anyeluz/shaloe.jpg"
+                     },
+                     {
+                         "id":  "ANY-010",
+                         "name":  "Shbanano Anyeluz",
+                         "brandId":  "anyeluz",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/anyeluz/shbanano.jpg"
+                     },
+                     {
+                         "id":  "ANY-011",
+                         "name":  "Shcebolla Anyeluz",
+                         "brandId":  "anyeluz",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/anyeluz/shcebolla.jpg"
+                     },
+                     {
+                         "id":  "ANY-012",
+                         "name":  "Shginseng Anyeluz",
+                         "brandId":  "anyeluz",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/anyeluz/shginseng.jpg"
+                     },
+                     {
+                         "id":  "SM-AY-001",
+                         "name":  "Shampoo Romero Anyeluz",
+                         "brandId":  "anyeluz",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/anyeluz/shromero.jpg"
+                     },
+                     {
+                         "id":  "ANY-014",
+                         "name":  "Shseco Anyeluz",
+                         "brandId":  "anyeluz",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/anyeluz/shseco.jpg"
+                     },
+                     {
+                         "id":  "BIO-001",
+                         "name":  "Ac Biosophia",
+                         "brandId":  "biosophia",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/biosophia/ac.jpg"
+                     },
+                     {
+                         "id":  "BIO-002",
+                         "name":  "Sh Biosophia",
+                         "brandId":  "biosophia",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/biosophia/sh.jpg"
+                     },
+                     {
+                         "id":  "SM-BS-001",
+                         "name":  "Terapia Biosophia",
+                         "brandId":  "biosophia",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/biosophia/terapia.jpg"
+                     },
+                     {
+                         "id":  "SM-BL-001",
+                         "name":  "Polvo Traslúcido Bloomshell",
+                         "brandId":  "bloomshell",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/bloomshell/polvotraslu.jpg"
+                     },
+                     {
+                         "id":  "BLO-002",
+                         "name":  "Rosa Bloomshell",
+                         "brandId":  "bloomshell",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/bloomshell/rosa.jpg"
+                     },
+                     {
+                         "id":  "BRU-001",
+                         "name":  "Hechizo BrujerÃ­a",
+                         "brandId":  "brujeria",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/brujeria/hechizo.jpg"
+                     },
+                     {
+                         "id":  "SM-BR-001",
+                         "name":  "Termoprotector Brujería",
+                         "brandId":  "brujeria",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/brujeria/termopro.jpg"
+                     },
+                     {
+                         "id":  "SM-CH-001",
+                         "name":  "Línea Morada Click Hair",
+                         "brandId":  "click-hair",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/click-hair/morado.jpg"
+                     },
+                     {
+                         "id":  "COM-001",
+                         "name":  "Curly Complementos",
+                         "brandId":  "complementos",
+                         "categoryId":  "skin-care",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/complementos/curly.jpg"
+                     },
+                     {
+                         "id":  "SM-CP-001",
+                         "name":  "Ice Roller",
+                         "brandId":  "complementos",
+                         "categoryId":  "skin-care",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/complementos/iceroller.jpg"
+                     },
+                     {
+                         "id":  "SM-EL-001",
+                         "name":  "Cepillo Secador",
+                         "brandId":  "electricos",
+                         "categoryId":  "accesorios",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/electricos/cepillosecador.jpg"
+                     },
+                     {
+                         "id":  "ELE-002",
+                         "name":  "Pronova ElÃ©ctricos",
+                         "brandId":  "electricos",
+                         "categoryId":  "accesorios",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/electricos/pronova.jpg"
+                     },
+                     {
+                         "id":  "ELE-003",
+                         "name":  "Rizadora ElÃ©ctricos",
+                         "brandId":  "electricos",
+                         "categoryId":  "accesorios",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/electricos/rizadora.jpg"
+                     },
+                     {
+                         "id":  "SM-FS-001",
+                         "name":  "Camelia Fruto Salvaje",
+                         "brandId":  "fruto-salvaje",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/fruto-salvaje/chcamelia.jpg"
+                     },
+                     {
+                         "id":  "GIR-001",
+                         "name":  "Haloe Girly",
+                         "brandId":  "girly",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/girly/haloe.jpg"
+                     },
+                     {
+                         "id":  "SM-GR-001",
+                         "name":  "Polvo Rosado 10g Girly",
+                         "brandId":  "girly",
+                         "categoryId":  "maquillaje",
+                         "size":  "10 g",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/girly/polvorosado10g.jpg"
+                     },
+                     {
+                         "id":  "GIR-003",
+                         "name":  "Polvotras10g Girly",
+                         "brandId":  "girly",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/girly/polvotras10g.jpg"
+                     },
+                     {
+                         "id":  "SM-JL-001",
+                         "name":  "Tinta Jelly",
+                         "brandId":  "jelly",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/jelly/tinta.jpg"
+                     },
+                     {
+                         "id":  "KAB-001",
+                         "name":  "Aclarante Kaba",
+                         "brandId":  "kaba",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/kaba/aclarante.jpg"
+                     },
+                     {
+                         "id":  "KAB-002",
+                         "name":  "Acondicionador Kaba",
+                         "brandId":  "kaba",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/kaba/acondicionador.jpeg"
+                     },
+                     {
+                         "id":  "KAB-003",
+                         "name":  "Arriesgada Kaba",
+                         "brandId":  "kaba",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/kaba/arriesgada.jpeg"
+                     },
+                     {
+                         "id":  "SM-KB-001",
+                         "name":  "Biomascarilla Kaba",
+                         "brandId":  "kaba",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/kaba/biomascarilla.jpeg"
+                     },
+                     {
+                         "id":  "KAB-005",
+                         "name":  "Confidente Kaba",
+                         "brandId":  "kaba",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/kaba/confidente.jpg"
+                     },
+                     {
+                         "id":  "KAB-006",
+                         "name":  "Despigmentante Kaba",
+                         "brandId":  "kaba",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/kaba/despigmentante.jpg"
+                     },
+                     {
+                         "id":  "KAB-007",
+                         "name":  "Exitosa Kaba",
+                         "brandId":  "kaba",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/kaba/exitosa.jpg"
+                     },
+                     {
+                         "id":  "KAB-008",
+                         "name":  "Pocima Kaba",
+                         "brandId":  "kaba",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/kaba/pocima.jpg"
+                     },
+                     {
+                         "id":  "KAB-009",
+                         "name":  "Poderosa Kaba",
+                         "brandId":  "kaba",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/kaba/poderosa.jpeg"
+                     },
+                     {
+                         "id":  "KAB-010",
+                         "name":  "Repola Kaba",
+                         "brandId":  "kaba",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/kaba/repola.jpeg"
+                     },
+                     {
+                         "id":  "KAB-011",
+                         "name":  "Shcebolla Kaba",
+                         "brandId":  "kaba",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/kaba/shcebolla.jpeg"
+                     },
+                     {
+                         "id":  "KAB-012",
+                         "name":  "Sonadora Kaba",
+                         "brandId":  "kaba",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/kaba/sonadora.jpeg"
+                     },
+                     {
+                         "id":  "SM-KB-002",
+                         "name":  "Tónico Kaba",
+                         "brandId":  "kaba",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/kaba/tonico.jpg"
+                     },
+                     {
+                         "id":  "SM-MA-001",
+                         "name":  "Kit Repolarizador La Magia de Avrill",
+                         "brandId":  "la-magia-de-avrill",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/la-magia-de-avrill/kitrepolarizador.jpg"
+                     },
+                     {
+                         "id":  "SM-LM-001",
+                         "name":  "Polímero Lamour",
+                         "brandId":  "lamour",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/lamour/polimero.jpg"
+                     },
+                     {
+                         "id":  "LAR-001",
+                         "name":  "Anticaspa La Receta",
+                         "brandId":  "la-receta",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/la-receta/anticaspa.jpg"
+                     },
+                     {
+                         "id":  "SM-LR-001",
+                         "name":  "Exfoliante La Receta",
+                         "brandId":  "la-receta",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/la-receta/exfoliante.jpg"
+                     },
+                     {
+                         "id":  "LAR-003",
+                         "name":  "Puntas Cbd La Receta",
+                         "brandId":  "la-receta",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/la-receta/puntas-cbd.jpg"
+                     },
+                     {
+                         "id":  "SM-LE-001",
+                         "name":  "Mantequilla Lluvia de Estrellas",
+                         "brandId":  "lluvia-de-estrellas",
+                         "categoryId":  "corporal",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/lluvia-de-estrellas/mantequilla.jpg"
+                     },
+                     {
+                         "id":  "MAG-001",
+                         "name":  "Accebolla Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/accebolla.jpg"
+                     },
+                     {
+                         "id":  "MAG-002",
+                         "name":  "Acmanzanilla Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/acmanzanilla.jpg"
+                     },
+                     {
+                         "id":  "MAG-003",
+                         "name":  "Acnina Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/acnina.jpg"
+                     },
+                     {
+                         "id":  "MAG-004",
+                         "name":  "Acnino Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/acnino.jpg"
+                     },
+                     {
+                         "id":  "MAG-005",
+                         "name":  "Acromero Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/acromero.jpg"
+                     },
+                     {
+                         "id":  "MAG-006",
+                         "name":  "Arroz Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/arroz.jpg"
+                     },
+                     {
+                         "id":  "SM-MN-001",
+                         "name":  "Crema de Peinar Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/cremapeinar.jpg"
+                     },
+                     {
+                         "id":  "MAG-008",
+                         "name":  "Frutas Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/frutas.jpg"
+                     },
+                     {
+                         "id":  "MAG-009",
+                         "name":  "Huevo Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/huevo.jpg"
+                     },
+                     {
+                         "id":  "MAG-010",
+                         "name":  "Locion Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/locion.jpg"
+                     },
+                     {
+                         "id":  "MAG-011",
+                         "name":  "Shaloe Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/shaloe.jpg"
+                     },
+                     {
+                         "id":  "MAG-012",
+                         "name":  "Shanina Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/shanina.jpg"
+                     },
+                     {
+                         "id":  "MAG-013",
+                         "name":  "Shkidnino Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/shkidnino.jpg"
+                     },
+                     {
+                         "id":  "MAG-014",
+                         "name":  "Shmanzanillla Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/shmanzanillla.jpg"
+                     },
+                     {
+                         "id":  "MAG-015",
+                         "name":  "Shromero Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/shromero.jpg"
+                     },
+                     {
+                         "id":  "MAG-016",
+                         "name":  "Tonico Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/tonico.jpg"
+                     },
+                     {
+                         "id":  "MAG-017",
+                         "name":  "Vitaminas Magia Natural",
+                         "brandId":  "magia-natural",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/magia-natural/vitaminas.jpg"
+                     },
+                     {
+                         "id":  "SM-MZ-001",
+                         "name":  "Mascarilla Mariana Zapata",
+                         "brandId":  "mariana-zapata",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/mariana-zapata/mascarilla.jpg"
+                     },
+                     {
+                         "id":  "SM-MW-001",
+                         "name":  "Chocolate Mawie",
+                         "brandId":  "mawie",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/mawie/chocolate.jpg"
+                     },
+                     {
+                         "id":  "MAW-002",
+                         "name":  "Dhcerwomen Mawie",
+                         "brandId":  "mawie",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/mawie/dhcerwomen.jpg"
+                     },
+                     {
+                         "id":  "MAW-003",
+                         "name":  "Mayonesa Mawie",
+                         "brandId":  "mawie",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/mawie/mayonesa.jpg"
+                     },
+                     {
+                         "id":  "MII-001",
+                         "name":  "Boom Miis Cosmetics",
+                         "brandId":  "miis-cosmetics",
+                         "categoryId":  "facial",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/miis-cosmetics/boom.jpg"
+                     },
+                     {
+                         "id":  "SM-MC-001",
+                         "name":  "Desmaquillante Miis Cosmetics",
+                         "brandId":  "miis-cosmetics",
+                         "categoryId":  "facial",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/miis-cosmetics/desmaquillante.jpg"
+                     },
+                     {
+                         "id":  "MIL-001",
+                         "name":  "Acherbal Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/acherbal.jpg"
+                     },
+                     {
+                         "id":  "MIL-002",
+                         "name":  "Ampelixir Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/ampelixir.jpg"
+                     },
+                     {
+                         "id":  "MIL-003",
+                         "name":  "Amprescate Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/amprescate.jpg"
+                     },
+                     {
+                         "id":  "MIL-004",
+                         "name":  "Bali Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/bali.jpg"
+                     },
+                     {
+                         "id":  "MIL-005",
+                         "name":  "Biorepolarizador Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/biorepolarizador.jpg"
+                     },
+                     {
+                         "id":  "MIL-006",
+                         "name":  "Ceverde Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/ceverde.jpg"
+                     },
+                     {
+                         "id":  "MIL-007",
+                         "name":  "Con Color Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/con-color.jpg"
+                     },
+                     {
+                         "id":  "MIL-008",
+                         "name":  "Cprosa Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/cprosa.jpg"
+                     },
+                     {
+                         "id":  "MIL-009",
+                         "name":  "Desgold Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/desgold.jpg"
+                     },
+                     {
+                         "id":  "MIL-010",
+                         "name":  "Desmartina Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/desmartina.jpg"
+                     },
+                     {
+                         "id":  "MIL-011",
+                         "name":  "Destradicional Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/destradicional.jpg"
+                     },
+                     {
+                         "id":  "MIL-012",
+                         "name":  "Gold Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/gold.jpg"
+                     },
+                     {
+                         "id":  "SM-ML-002",
+                         "name":  "Gotas Mágicas Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/gotas.jpg"
+                     },
+                     {
+                         "id":  "MIL-014",
+                         "name":  "Hairwax Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/hairwax.jpg"
+                     },
+                     {
+                         "id":  "MIL-015",
+                         "name":  "Irresistible Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/irresistible.jpg"
+                     },
+                     {
+                         "id":  "MIL-016",
+                         "name":  "Lohidratante Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/lohidratante.jpg"
+                     },
+                     {
+                         "id":  "MIL-017",
+                         "name":  "Majestuosa Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/majestuosa.jpg"
+                     },
+                     {
+                         "id":  "MIL-018",
+                         "name":  "Martina Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/martina.jpg"
+                     },
+                     {
+                         "id":  "MIL-019",
+                         "name":  "Masherbal Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/masherbal.jpg"
+                     },
+                     {
+                         "id":  "MIL-020",
+                         "name":  "Masmultivitaminica Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/masmultivitaminica.jpg"
+                     },
+                     {
+                         "id":  "MIL-021",
+                         "name":  "Serumcorp Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/serumcorp.jpg"
+                     },
+                     {
+                         "id":  "MIL-022",
+                         "name":  "Serumrevi Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/serumrevi.jpg"
+                     },
+                     {
+                         "id":  "MIL-023",
+                         "name":  "Shemergencia Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/shemergencia.jpg"
+                     },
+                     {
+                         "id":  "MIL-024",
+                         "name":  "Shherbal Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/shherbal.jpg"
+                     },
+                     {
+                         "id":  "MIL-025",
+                         "name":  "Shkids Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/shkids.jpg"
+                     },
+                     {
+                         "id":  "MIL-026",
+                         "name":  "Shmagia Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/shmagia.jpg"
+                     },
+                     {
+                         "id":  "MIL-027",
+                         "name":  "Shultranutritivo Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/shultranutritivo.jpg"
+                     },
+                     {
+                         "id":  "MIL-028",
+                         "name":  "Sincolor Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/sincolor.jpg"
+                     },
+                     {
+                         "id":  "MIL-029",
+                         "name":  "Sublime Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/sublime.jpg"
+                     },
+                     {
+                         "id":  "MIL-030",
+                         "name":  "Tonicoherbal Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/tonicoherbal.jpg"
+                     },
+                     {
+                         "id":  "MIL-031",
+                         "name":  "Trtemergencia Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/trtemergencia.jpg"
+                     },
+                     {
+                         "id":  "SM-ML-001",
+                         "name":  "Tratamiento Frutas Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "Destacado",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/trtfrutas.jpg"
+                     },
+                     {
+                         "id":  "MIL-033",
+                         "name":  "Trtrizos Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/trtrizos.jpg"
+                     },
+                     {
+                         "id":  "MIL-034",
+                         "name":  "Ttmagia Milagros",
+                         "brandId":  "milagros",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/milagros/ttmagia.jpg"
+                     },
+                     {
+                         "id":  "MON-001",
+                         "name":  "201 Montoc",
+                         "brandId":  "montoc",
+                         "categoryId":  "skin-care",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/montoc/201.jpg"
+                     },
+                     {
+                         "id":  "MON-002",
+                         "name":  "203 Montoc",
+                         "brandId":  "montoc",
+                         "categoryId":  "skin-care",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/montoc/203.jpg"
+                     },
+                     {
+                         "id":  "MON-003",
+                         "name":  "Humide Montoc",
+                         "brandId":  "montoc",
+                         "categoryId":  "skin-care",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/montoc/humide.jpg"
+                     },
+                     {
+                         "id":  "SM-MT-001",
+                         "name":  "Niacinamida Montoc",
+                         "brandId":  "montoc",
+                         "categoryId":  "skin-care",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/montoc/niacinamida.jpg"
+                     },
+                     {
+                         "id":  "NAT-001",
+                         "name":  "Cafe 120Ml Natural Sant",
+                         "brandId":  "natural-sant",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/natural-sant/cafe-120ml.jpg"
+                     },
+                     {
+                         "id":  "SM-NS-001",
+                         "name":  "Café 250ml Natural Sant",
+                         "brandId":  "natural-sant",
+                         "categoryId":  "capilar",
+                         "size":  "250 ml",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/natural-sant/cafe-250ml.jpg"
+                     },
+                     {
+                         "id":  "NAT-003",
+                         "name":  "Coco Natural Sant",
+                         "brandId":  "natural-sant",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/natural-sant/coco.jpg"
+                     },
+                     {
+                         "id":  "NAT-004",
+                         "name":  "Romero 250Ml Natural Sant",
+                         "brandId":  "natural-sant",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/natural-sant/romero-250ml.jpg"
+                     },
+                     {
+                         "id":  "NAT-005",
+                         "name":  "Shparacidas Natural Sant",
+                         "brandId":  "natural-sant",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/natural-sant/shparacidas.jpg"
+                     },
+                     {
+                         "id":  "NAT-006",
+                         "name":  "Tonico Natural Sant",
+                         "brandId":  "natural-sant",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/natural-sant/tonico.jpg"
+                     },
+                     {
+                         "id":  "NAT-007",
+                         "name":  "Trcebolla Natural Sant",
+                         "brandId":  "natural-sant",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/natural-sant/trcebolla.jpg"
+                     },
+                     {
+                         "id":  "NAT-008",
+                         "name":  "Trromero Natural Sant",
+                         "brandId":  "natural-sant",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/natural-sant/trromero.jpg"
+                     },
+                     {
+                         "id":  "NAT-009",
+                         "name":  "Viajero Natural Sant",
+                         "brandId":  "natural-sant",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/natural-sant/viajero.jpg"
+                     },
+                     {
+                         "id":  "SM-OL-001",
+                         "name":  "Antihumedad Olé",
+                         "brandId":  "ole",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ole/antihumedad.jpg"
+                     },
+                     {
+                         "id":  "OLE-002",
+                         "name":  "Cafe OlÃ©",
+                         "brandId":  "ole",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ole/cafe.jpg"
+                     },
+                     {
+                         "id":  "OLE-003",
+                         "name":  "Mixfrutas OlÃ©",
+                         "brandId":  "ole",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ole/mixfrutas.jpg"
+                     },
+                     {
+                         "id":  "OLE-004",
+                         "name":  "Paris OlÃ©",
+                         "brandId":  "ole",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ole/paris.jpg"
+                     },
+                     {
+                         "id":  "OLE-005",
+                         "name":  "Pulidor OlÃ©",
+                         "brandId":  "ole",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ole/pulidor.jpg"
+                     },
+                     {
+                         "id":  "OLE-006",
+                         "name":  "Stick OlÃ©",
+                         "brandId":  "ole",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ole/stick.jpg"
+                     },
+                     {
+                         "id":  "OLE-007",
+                         "name":  "Stickcolor OlÃ©",
+                         "brandId":  "ole",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ole/stickcolor.jpg"
+                     },
+                     {
+                         "id":  "OLE-008",
+                         "name":  "Termo OlÃ©",
+                         "brandId":  "ole",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ole/termo.jpg"
+                     },
+                     {
+                         "id":  "PIE-001",
+                         "name":  "Dry Piel de Oro",
+                         "brandId":  "piel-de-oro",
+                         "categoryId":  "corporal",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/piel-de-oro/dry.jpg"
+                     },
+                     {
+                         "id":  "SM-PO-001",
+                         "name":  "Exfoliante Piel de Oro",
+                         "brandId":  "piel-de-oro",
+                         "categoryId":  "corporal",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/piel-de-oro/exfo.jpg"
+                     },
+                     {
+                         "id":  "SM-PC-001",
+                         "name":  "Ancestral La Poción",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "Destacado",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/ancestral.jpg"
+                     },
+                     {
+                         "id":  "POC-002",
+                         "name":  "Bitme La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/bitme.jpg"
+                     },
+                     {
+                         "id":  "POC-003",
+                         "name":  "Boreal La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/boreal.jpg"
+                     },
+                     {
+                         "id":  "POC-004",
+                         "name":  "Dual La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/dual.jpg"
+                     },
+                     {
+                         "id":  "POC-005",
+                         "name":  "Dutonic La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/dutonic.jpg"
+                     },
+                     {
+                         "id":  "POC-006",
+                         "name":  "Espuma La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/espuma.jpg"
+                     },
+                     {
+                         "id":  "POC-007",
+                         "name":  "Leaveon La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/leaveon.jpg"
+                     },
+                     {
+                         "id":  "POC-008",
+                         "name":  "Plex La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/plex.jpg"
+                     },
+                     {
+                         "id":  "POC-009",
+                         "name":  "Praia La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/praia.jpg"
+                     },
+                     {
+                         "id":  "POC-010",
+                         "name":  "Refillan La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/refillan.jpg"
+                     },
+                     {
+                         "id":  "POC-011",
+                         "name":  "Refillton La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/refillton.jpg"
+                     },
+                     {
+                         "id":  "POC-012",
+                         "name":  "Shcaida La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/shcaida.jpg"
+                     },
+                     {
+                         "id":  "POC-013",
+                         "name":  "Shgrasa La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/shgrasa.jpg"
+                     },
+                     {
+                         "id":  "POC-014",
+                         "name":  "Shpocion La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/shpocion.jpg"
+                     },
+                     {
+                         "id":  "POC-015",
+                         "name":  "Shtongole La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/shtongole.jpg"
+                     },
+                     {
+                         "id":  "POC-016",
+                         "name":  "Tongolr La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/tongolr.jpg"
+                     },
+                     {
+                         "id":  "POC-017",
+                         "name":  "Tonico La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/tonico.jpg"
+                     },
+                     {
+                         "id":  "POC-018",
+                         "name":  "Trpocion La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/trpocion.jpg"
+                     },
+                     {
+                         "id":  "POC-019",
+                         "name":  "Trtongole La PociÃ³n",
+                         "brandId":  "pocion",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pocion/trtongole.jpg"
+                     },
+                     {
+                         "id":  "PRO-001",
+                         "name":  "Maxi Prosa",
+                         "brandId":  "prosa",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/prosa/maxi.jpg"
+                     },
+                     {
+                         "id":  "SM-PR-001",
+                         "name":  "Pestañina Maxi-Volumen Prosa",
+                         "brandId":  "prosa",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/prosa/maxi-volumen.jpg"
+                     },
+                     {
+                         "id":  "PRO-003",
+                         "name":  "Profesional Prosa",
+                         "brandId":  "prosa",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/prosa/profesional.jpg"
+                     },
+                     {
+                         "id":  "SM-PY-001",
+                         "name":  "Bye PYT",
+                         "brandId":  "pyt",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/pyt/bye.jpg"
+                     },
+                     {
+                         "id":  "RAY-001",
+                         "name":  "Mg 9088 Rayitos",
+                         "brandId":  "rayitos",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/rayitos/_mg_9088.jpeg"
+                     },
+                     {
+                         "id":  "RAY-002",
+                         "name":  "Mg 9211 Rayitos",
+                         "brandId":  "rayitos",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/rayitos/_mg_9211.jpeg"
+                     },
+                     {
+                         "id":  "RAY-003",
+                         "name":  "Mg 9229 Rayitos",
+                         "brandId":  "rayitos",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/rayitos/_mg_9229.jpeg"
+                     },
+                     {
+                         "id":  "RAY-004",
+                         "name":  "Mg 9374 Rayitos",
+                         "brandId":  "rayitos",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/rayitos/_mg_9374.jpeg"
+                     },
+                     {
+                         "id":  "SM-RY-001",
+                         "name":  "Rayito",
+                         "brandId":  "rayitos",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/rayitos/rayito.jpg"
+                     },
+                     {
+                         "id":  "RIT-001",
+                         "name":  "1 8A20bfeb 313F 41Db B486 6614411A0c37 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/1_8a20bfeb-313f-41db-b486-6614411a0c37.webp"
+                     },
+                     {
+                         "id":  "RIT-002",
+                         "name":  "1 B525c0fa 915B 444F 8Ef5 B62368f4ec95 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/1_b525c0fa-915b-444f-8ef5-b62368f4ec95.webp"
+                     },
+                     {
+                         "id":  "RIT-003",
+                         "name":  "1 F7a38011 E2c3 4A34 A50e 24690Dda8bb6 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/1_f7a38011-e2c3-4a34-a50e-24690dda8bb6.webp"
+                     },
+                     {
+                         "id":  "RIT-004",
+                         "name":  "120Ml Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/120ml.jpg"
+                     },
+                     {
+                         "id":  "RIT-005",
+                         "name":  "3 Fcdecb7c D0b5 4Af9 B436 5412C78dbc18 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/3_fcdecb7c-d0b5-4af9-b436-5412c78dbc18.webp"
+                     },
+                     {
+                         "id":  "RIT-006",
+                         "name":  "Aji 1 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/aji-1.webp"
+                     },
+                     {
+                         "id":  "RIT-007",
+                         "name":  "Aji 2 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/aji-2.webp"
+                     },
+                     {
+                         "id":  "RIT-008",
+                         "name":  "Bomba 1 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/bomba-1.webp"
+                     },
+                     {
+                         "id":  "RIT-009",
+                         "name":  "Bomba 3 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/bomba-3.webp"
+                     },
+                     {
+                         "id":  "RIT-010",
+                         "name":  "Cebolla 2 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/cebolla-2.webp"
+                     },
+                     {
+                         "id":  "RIT-011",
+                         "name":  "Cebolla Rosada Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/cebolla-rosada.webp"
+                     },
+                     {
+                         "id":  "SM-RB-001",
+                         "name":  "Keratina 1L Ritual Botánico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "1 L",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/kera-1ltr.jpg"
+                     },
+                     {
+                         "id":  "RIT-013",
+                         "name":  "Kit Keratina Litro 22 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/kit_keratina_litro_22.webp"
+                     },
+                     {
+                         "id":  "RIT-014",
+                         "name":  "Mantequilla 1 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/mantequilla-1.webp"
+                     },
+                     {
+                         "id":  "RIT-015",
+                         "name":  "Mantequilla 2 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/mantequilla-2.webp"
+                     },
+                     {
+                         "id":  "RIT-016",
+                         "name":  "Plex 1 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/plex-1.webp"
+                     },
+                     {
+                         "id":  "RIT-017",
+                         "name":  "Plex 2 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/plex-2.webp"
+                     },
+                     {
+                         "id":  "RIT-018",
+                         "name":  "Prfritual Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/prfritual.jpg"
+                     },
+                     {
+                         "id":  "RIT-019",
+                         "name":  "Romero 1 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/romero-1.webp"
+                     },
+                     {
+                         "id":  "RIT-020",
+                         "name":  "Romero 2 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/romero-2.webp"
+                     },
+                     {
+                         "id":  "RIT-021",
+                         "name":  "Termo Mini Duo Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/termo_mini_duo.webp"
+                     },
+                     {
+                         "id":  "RIT-022",
+                         "name":  "Termo Mini Duo 2 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/termo_mini_duo-2.webp"
+                     },
+                     {
+                         "id":  "RIT-023",
+                         "name":  "Termo Rosa 1 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/termo_rosa-1.webp"
+                     },
+                     {
+                         "id":  "RIT-024",
+                         "name":  "Termo Rosa 2 Ritual BotÃ¡nico",
+                         "brandId":  "ritual-botanico",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ritual-botanico/termo_rosa-2.webp"
+                     },
+                     {
+                         "id":  "ROC-001",
+                         "name":  "Cannabis RocÃ­o de Oro",
+                         "brandId":  "rocio-de-oro",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/rocio-de-oro/cannabis.jpg"
+                     },
+                     {
+                         "id":  "ROC-002",
+                         "name":  "Coco RocÃ­o de Oro",
+                         "brandId":  "rocio-de-oro",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/rocio-de-oro/coco.jpg"
+                     },
+                     {
+                         "id":  "ROC-003",
+                         "name":  "Masc RocÃ­o de Oro",
+                         "brandId":  "rocio-de-oro",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/rocio-de-oro/masc.jpg"
+                     },
+                     {
+                         "id":  "SM-RO-001",
+                         "name":  "Spray Rocío de Oro",
+                         "brandId":  "rocio-de-oro",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/rocio-de-oro/spray.jpg"
+                     },
+                     {
+                         "id":  "RUB-001",
+                         "name":  "Manzana Ruby Rose",
+                         "brandId":  "ruby-rose",
+                         "categoryId":  "facial",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ruby-rose/manzana.jpg"
+                     },
+                     {
+                         "id":  "SM-RR-001",
+                         "name":  "Uva Ruby Rose",
+                         "brandId":  "ruby-rose",
+                         "categoryId":  "facial",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/ruby-rose/uva.jpg"
+                     },
+                     {
+                         "id":  "SM-SK-001",
+                         "name":  "Got2b Schwarzkopf",
+                         "brandId":  "schwarzkopf",
+                         "categoryId":  "capilar",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/schwarzkopf/go2b.jpg"
+                     },
+                     {
+                         "id":  "TRE-001",
+                         "name":  "Aloe Trendy",
+                         "brandId":  "trendy",
+                         "categoryId":  "skin-care",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/trendy/aloe.jpg"
+                     },
+                     {
+                         "id":  "TRE-002",
+                         "name":  "Controlgrasa Trendy",
+                         "brandId":  "trendy",
+                         "categoryId":  "skin-care",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/trendy/controlgrasa.jpg"
+                     },
+                     {
+                         "id":  "TRE-003",
+                         "name":  "Espuma Trendy",
+                         "brandId":  "trendy",
+                         "categoryId":  "skin-care",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/trendy/espuma.jpg"
+                     },
+                     {
+                         "id":  "SM-TR-001",
+                         "name":  "Hidratante Trendy",
+                         "brandId":  "trendy",
+                         "categoryId":  "skin-care",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/trendy/hidratante.jpg"
+                     },
+                     {
+                         "id":  "TRE-005",
+                         "name":  "Niacinamida Trendy",
+                         "brandId":  "trendy",
+                         "categoryId":  "skin-care",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/trendy/niacinamida.jpg"
+                     },
+                     {
+                         "id":  "TRE-006",
+                         "name":  "Polvo Trendy",
+                         "brandId":  "trendy",
+                         "categoryId":  "skin-care",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/trendy/polvo.jpg"
+                     },
+                     {
+                         "id":  "TRE-007",
+                         "name":  "Protector Sola Trendy",
+                         "brandId":  "trendy",
+                         "categoryId":  "skin-care",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/trendy/protector-sola.jpg"
+                     },
+                     {
+                         "id":  "SM-VB-001",
+                         "name":  "Golden Vive Beuty",
+                         "brandId":  "vive-beuty",
+                         "categoryId":  "corporal",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/vive-beuty/golden.jpg"
+                     },
+                     {
+                         "id":  "VIV-002",
+                         "name":  "Lirioblanco Vive Beuty",
+                         "brandId":  "vive-beuty",
+                         "categoryId":  "corporal",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/vive-beuty/lirioblanco.jpg"
+                     },
+                     {
+                         "id":  "VIV-003",
+                         "name":  "Secretodorado Vive Beuty",
+                         "brandId":  "vive-beuty",
+                         "categoryId":  "corporal",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/vive-beuty/secretodorado.jpg"
+                     },
+                     {
+                         "id":  "VIV-004",
+                         "name":  "Suenocelestial Vive Beuty",
+                         "brandId":  "vive-beuty",
+                         "categoryId":  "corporal",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/vive-beuty/suenocelestial.jpg"
+                     },
+                     {
+                         "id":  "ZAM-001",
+                         "name":  "Aclarante Zamia",
+                         "brandId":  "zamia",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/zamia/aclarante.jpg"
+                     },
+                     {
+                         "id":  "SM-ZM-001",
+                         "name":  "Pink Velvet Zamia",
+                         "brandId":  "zamia",
+                         "categoryId":  "maquillaje",
+                         "size":  "",
+                         "price":  0,
+                         "badge":  "",
+                         "inStock":  true,
+                         "image":  "assets/products/zamia/pink-velvet.jpg"
+                     }
+                 ]
 }
