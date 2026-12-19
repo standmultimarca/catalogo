@@ -1968,7 +1968,7 @@
                      },
                      {
                          "id":  "OLE-002",
-                         "name":  "Cafe OlÃ©",
+                         "name":  "Cafe Olé",
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -1979,7 +1979,7 @@
                      },
                      {
                          "id":  "OLE-003",
-                         "name":  "Mixfrutas OlÃ©",
+                         "name":  "Mixfrutas Olé",
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -1990,7 +1990,7 @@
                      },
                      {
                          "id":  "OLE-004",
-                         "name":  "Paris OlÃ©",
+                         "name":  "Paris Olé",
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2001,7 +2001,7 @@
                      },
                      {
                          "id":  "OLE-005",
-                         "name":  "Pulidor OlÃ©",
+                         "name":  "Pulidor Olé",
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2012,7 +2012,7 @@
                      },
                      {
                          "id":  "OLE-006",
-                         "name":  "Stick OlÃ©",
+                         "name":  "Stick Olé",
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2023,7 +2023,7 @@
                      },
                      {
                          "id":  "OLE-007",
-                         "name":  "Stickcolor OlÃ©",
+                         "name":  "Stickcolor Olé",
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2034,7 +2034,7 @@
                      },
                      {
                          "id":  "OLE-008",
-                         "name":  "Termo OlÃ©",
+                         "name":  "Termo Olé",
                          "brandId":  "ole",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2078,7 +2078,7 @@
                      },
                      {
                          "id":  "POC-002",
-                         "name":  "Bitme La PociÃ³n",
+                         "name":  "Bitme La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2089,7 +2089,7 @@
                      },
                      {
                          "id":  "POC-003",
-                         "name":  "Boreal La PociÃ³n",
+                         "name":  "Boreal La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2100,7 +2100,7 @@
                      },
                      {
                          "id":  "POC-004",
-                         "name":  "Dual La PociÃ³n",
+                         "name":  "Dual La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2111,7 +2111,7 @@
                      },
                      {
                          "id":  "POC-005",
-                         "name":  "Dutonic La PociÃ³n",
+                         "name":  "Dutonic La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2122,7 +2122,7 @@
                      },
                      {
                          "id":  "POC-006",
-                         "name":  "Espuma La PociÃ³n",
+                         "name":  "Espuma La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2133,7 +2133,7 @@
                      },
                      {
                          "id":  "POC-007",
-                         "name":  "Leaveon La PociÃ³n",
+                         "name":  "Leaveon La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2144,7 +2144,7 @@
                      },
                      {
                          "id":  "POC-008",
-                         "name":  "Plex La PociÃ³n",
+                         "name":  "Plex La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2155,7 +2155,7 @@
                      },
                      {
                          "id":  "POC-009",
-                         "name":  "Praia La PociÃ³n",
+                         "name":  "Praia La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2166,7 +2166,7 @@
                      },
                      {
                          "id":  "POC-010",
-                         "name":  "Refillan La PociÃ³n",
+                         "name":  "Refillan La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2177,7 +2177,7 @@
                      },
                      {
                          "id":  "POC-011",
-                         "name":  "Refillton La PociÃ³n",
+                         "name":  "Refillton La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2188,7 +2188,7 @@
                      },
                      {
                          "id":  "POC-012",
-                         "name":  "Shcaida La PociÃ³n",
+                         "name":  "Shcaida La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2199,7 +2199,7 @@
                      },
                      {
                          "id":  "POC-013",
-                         "name":  "Shgrasa La PociÃ³n",
+                         "name":  "Shgrasa La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2210,7 +2210,7 @@
                      },
                      {
                          "id":  "POC-014",
-                         "name":  "Shpocion La PociÃ³n",
+                         "name":  "Shpocion La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2221,7 +2221,7 @@
                      },
                      {
                          "id":  "POC-015",
-                         "name":  "Shtongole La PociÃ³n",
+                         "name":  "Shtongole La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2232,7 +2232,7 @@
                      },
                      {
                          "id":  "POC-016",
-                         "name":  "Tongolr La PociÃ³n",
+                         "name":  "Tongolr La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2243,7 +2243,7 @@
                      },
                      {
                          "id":  "POC-017",
-                         "name":  "Tonico La PociÃ³n",
+                         "name":  "Tonico La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2254,7 +2254,7 @@
                      },
                      {
                          "id":  "POC-018",
-                         "name":  "Trpocion La PociÃ³n",
+                         "name":  "Trpocion La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
@@ -2265,7 +2265,7 @@
                      },
                      {
                          "id":  "POC-019",
-                         "name":  "Trtongole La PociÃ³n",
+                         "name":  "Trtongole La Poción",
                          "brandId":  "pocion",
                          "categoryId":  "capilar",
                          "size":  "",
