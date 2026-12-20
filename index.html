@@ -12,6 +12,9 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="logo/Logo%20SM.png" />
 
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/styles.css?v=20261219e" />
+
   <!-- Open Graph (WhatsApp, Facebook, Instagram, LinkedIn) -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_CO" />
@@ -43,7 +46,7 @@
 <body>
   <!-- Barra superior de anuncio -->
   <div class="announcement-bar" id="promoBanner">
-    <span>✨ Promo 4+ productos: elige obsequio (cosmetiquera, termo o llavero) · Envíos a todo el país</span>
+    <span>✨ Por compras mayor o igual a $250.000 elige obsequio: cosmetiquera, termo o llavero · Envíos a todo el país</span>
   </div>
 
   <!-- Header -->
@@ -194,7 +197,7 @@
             Escríbenos para recibir asesoría personalizada, confirmar disponibilidad o aplicar tu código de convenio.
           </p>
         </div>
-<div class="contact-details">
+        <div class="contact-details">
           <p class="contact-row">
             <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
               <path d="M12 21s-6-5.35-6-11a6 6 0 1 1 12 0c0 5.65-6 11-6 11Z" />
@@ -261,6 +264,7 @@
             </a>
           </p>
         </div>
+      </div>
     </section>
   </main>
 
@@ -279,9 +283,9 @@
       <button type="button" class="icon-btn" id="closeCartBtn" aria-label="Cerrar carrito">✕</button>
     </div>
 
-    <!-- Barra de progreso Promo 4+ -->
+    <!-- Barra de progreso de obsequio -->
     <div class="promo-meter" id="promoMeter">
-      <p id="promoMeterText">Agrega 4 productos para desbloquear tu obsequio 🎁</p>
+      <p id="promoMeterText">Agrega productos para desbloquear tu obsequio 🎁</p>
       <div class="progress-track">
         <div class="progress-fill" id="promoProgressBar" style="width: 0%"></div>
       </div>
@@ -328,7 +332,7 @@
         <input type="text" id="employeeCode" placeholder="Código convenio / fondo (opcional)" />
 
         <select id="giftChoice" class="hidden" aria-label="Elige tu obsequio">
-          <option value="">Elige tu obsequio (Promo 4+)</option>
+          <option value="">Elige tu obsequio ($250.000+)</option>
           <option value="Cosmetiquera">Cosmetiquera</option>
           <option value="Termo">Termo</option>
           <option value="Llavero">Llavero</option>
