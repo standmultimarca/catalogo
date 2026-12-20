@@ -1,4 +1,5 @@
 import { CartManager } from './cart.js';
+import { initQuickChat } from './chat-bot.js';
 
 const state = {
   data: null,
@@ -444,6 +445,7 @@ async function init() {
     renderProducts();
     renderCart();
     bindEvents();
+    initQuickChat(() => state.data);
   } catch (error) {
     console.error(error);
     els.resultsCount.textContent = 'Error cargando el catálogo';

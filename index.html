@@ -362,6 +362,46 @@
   <!-- Toast de confirmación -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <!-- Botón flotante y ventana de preguntas rápidas -->
+  <button
+    type="button"
+    class="chat-fab"
+    id="chatFabBtn"
+    aria-label="Abrir chat de preguntas rápidas"
+    aria-expanded="false"
+  >
+    💬
+  </button>
+
+  <section class="chat-widget hidden" id="chatWidget" aria-label="Asistente rápido de Stand Multimarca">
+    <div class="chat-widget-header">
+      <div>
+        <strong>Asistente Stand Multimarca</strong>
+        <span>Respuestas rápidas</span>
+      </div>
+      <button type="button" class="icon-btn" id="closeChatBtn" aria-label="Cerrar chat">✕</button>
+    </div>
+
+    <div class="chat-quick-chips" id="chatQuickChips">
+      <button type="button" data-q="obsequio">Obsequio $250k</button>
+      <button type="button" data-q="envio">Envíos y CC</button>
+      <button type="button" data-q="ubicacion">Dirección</button>
+      <button type="button" data-q="marcas">Marcas</button>
+    </div>
+
+    <div class="chat-messages" id="chatMessages"></div>
+
+    <form class="chat-form" id="chatForm">
+      <input
+        type="text"
+        id="chatInput"
+        placeholder="Pregunta por precios, envíos, obsequio..."
+        autocomplete="off"
+      />
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
   <script type="module" src="js/app.js"></script>
 </body>
 </html>
