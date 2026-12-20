@@ -30,7 +30,7 @@ export function initQuickChat(getCatalogData) {
     messagesBox.scrollTop = messagesBox.scrollHeight;
   };
 
-const buildWaLink = (waNumber, storeName, question) => {
+  const buildWaLink = (waNumber, storeName, question) => {
     const text = `Hola *${storeName || 'Stand Multimarca'}*, tengo esta consulta: ${question}`;
     return `https://wa.me/${escapeText(waNumber)}?text=${encodeURIComponent(text)}`;
   };
@@ -86,20 +86,6 @@ const buildWaLink = (waNumber, storeName, question) => {
       'No tengo ese dato exacto aquí. Puedes enviarnos tu pregunta directa:' +
       `<br/><a class="chat-wa-btn" href="${waUrl}" target="_blank" rel="noopener noreferrer">Enviar pregunta a WhatsApp</a>`
     );
-  };
-
-    const matches = (data?.products || [])
-      .filter((p) => p.name?.toLowerCase().includes(q))
-      .slice(0, 3);
-
-    if (matches.length) {
-      const list = matches
-        .map((p) => `• ${escapeText(p.name)} (${p.price > 0 ? `$${Number(p.price).toLocaleString('es-CO')}` : 'Consultar'})`)
-        .join('<br/>');
-      return `Encontré esto en el catálogo:<br/>${list}`;
-    }
-
-    return `No tengo ese dato exacto aquí. Puedes escribirnos por <a href="https://wa.me/${escapeText(wa)}" target="_blank" rel="noopener noreferrer">WhatsApp</a> para asesoría directa.`;
   };
 
   const handleQuery = (text) => {

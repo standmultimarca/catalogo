@@ -829,7 +829,7 @@ a {
 /* Toast */
 .toast {
   position: fixed;
-  bottom: 1.25rem;
+  bottom: 5rem;
   left: 50%;
   transform: translateX(-50%) translateY(120%);
   background: var(--text);
@@ -910,8 +910,10 @@ a {
     font-size: 0.75rem;
     white-space: nowrap;
   }
+}
 
-  .chat-fab {
+/* Chat rápido (PC y móvil) */
+.chat-fab {
   position: fixed;
   right: 1rem;
   bottom: 1rem;
@@ -925,6 +927,9 @@ a {
   font-size: 1.35rem;
   cursor: pointer;
   box-shadow: var(--shadow-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .chat-fab:hover {
@@ -1057,6 +1062,4 @@ a {
 
 .chat-wa-btn:hover {
   background: var(--whatsapp-dark);
-}
-
 }
