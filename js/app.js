@@ -47,6 +47,55 @@ const els = {
   currentYear: document.getElementById('currentYear')
 };
 
+const CHECKOUT_PREFS_KEY = 'stand_multimarca_checkout_prefs_v1';
+
+function escapeHtml(value = '') {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function loadCheckoutPrefs() {
+  try {
+    const raw = localStorage.getItem(CHECKOUT_PREFS_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch {
+    return null;
+  }
+}
+
+function saveCheckoutPrefs() {
+  const prefs = {
+    customerName: (els.customerName?.value || '').trim(),
+    deliveryMode: getSelectedDeliveryMode(),
+    employeeCode: (els.employeeCode?.value || '').trim()
+  };
+  try {
+    localStorage.setItem(CHECKOUT_PREFS_KEY, JSON.stringify(prefs));
+  } catch {
+    // Ignorar errores de cuota o modo privado restrictivo
+  }
+}
+
+function applyCheckoutPrefs() {
+  const prefs = loadCheckoutPrefs();
+  if (!prefs) return;
+
+  if (prefs.customerName && els.customerName) {
+    els.customerName.value = prefs.customerName;
+  }
+  if (prefs.employeeCode && els.employeeCode) {
+    els.employeeCode.value = prefs.employeeCode;
+  }
+  if (prefs.deliveryMode === 'delivery' || prefs.deliveryMode === 'pickup') {
+    const radio = document.querySelector(`input[name="deliveryMode"][value="${prefs.deliveryMode}"]`);
+    if (radio) radio.checked = true;
+  }
+}
+
 const PLACEHOLDER_IMG =
   'data:image/svg+xml;charset=UTF-8,' +
   encodeURIComponent(
@@ -103,7 +152,7 @@ function renderFilters() {
     `<button type="button" class="chip ${state.selectedCategory === 'all' ? 'active' : ''}" data-category="all">Todas</button>`,
     ...state.data.categories.map(
       (cat) =>
-        `<button type="button" class="chip ${state.selectedCategory === cat.id ? 'active' : ''}" data-category="${cat.id}">${cat.name}</button>`
+        `<button type="button" class="chip ${state.selectedCategory === cat.id ? 'active' : ''}" data-category="${escapeHtml(cat.id)}">${escapeHtml(cat.name)}</button>`
     )
   ].join('');
   els.categoryChips.innerHTML = chipsHtml;
@@ -111,7 +160,7 @@ function renderFilters() {
   const brandsHtml = [
     `<option value="all">Todas las marcas</option>`,
     ...state.data.brands.map(
-      (brand) => `<option value="${brand.id}">${brand.name}</option>`
+      (brand) => `<option value="${escapeHtml(brand.id)}">${escapeHtml(brand.name)}</option>`
     )
   ].join('');
   els.brandSelect.innerHTML = brandsHtml;
@@ -161,8 +210,13 @@ function renderProducts() {
     .map((product) => {
       const priceLabel = formatPrice(product.price);
       const isConsult = !product.price || product.price <= 0;
+      const safeId = escapeHtml(product.id);
+      const safeName = escapeHtml(product.name);
+      const safeBrand = escapeHtml(getBrandName(product.brandId));
+      const safeSize = escapeHtml(product.size || 'Presentación estándar');
+      const safeImage = escapeHtml(product.image || PLACEHOLDER_IMG);
       const badgeHtml = product.badge
-        ? `<span class="product-badge">${product.badge}</span>`
+        ? `<span class="product-badge">${escapeHtml(product.badge)}</span>`
         : '';
 
       return `
@@ -170,19 +224,19 @@ function renderProducts() {
           <div class="product-media">
             ${badgeHtml}
             <img
-              src="${product.image || PLACEHOLDER_IMG}"
-              alt="${product.name}"
+              src="${safeImage}"
+              alt="${safeName}"
               loading="lazy"
               onerror="this.src='${PLACEHOLDER_IMG}'"
             />
           </div>
           <div class="product-body">
-            <span class="product-meta">${getBrandName(product.brandId)}</span>
-            <h3 class="product-title">${product.name}</h3>
-            <p class="product-size">${product.size ? product.size : 'Presentación estándar'}</p>
+            <span class="product-meta">${safeBrand}</span>
+            <h3 class="product-title">${safeName}</h3>
+            <p class="product-size">${safeSize}</p>
             <div class="product-footer">
-              <span class="product-price ${isConsult ? 'consult' : ''}">${priceLabel}</span>
-              <button type="button" class="add-btn" data-add-id="${product.id}">
+              <span class="product-price ${isConsult ? 'consult' : ''}">${escapeHtml(priceLabel)}</span>
+              <button type="button" class="add-btn" data-add-id="${safeId}">
                 + Agregar
               </button>
             </div>
@@ -227,13 +281,13 @@ function renderCart() {
       (item) => `
       <div class="cart-item">
         <div class="cart-item-info">
-          <h4>${item.name}</h4>
-          <span>${item.size ? item.size + ' · ' : ''}${formatPrice(item.price)}</span>
+          <h4>${escapeHtml(item.name)}</h4>
+          <span>${item.size ? escapeHtml(item.size) + ' · ' : ''}${escapeHtml(formatPrice(item.price))}</span>
         </div>
         <div class="qty-controls">
-          <button type="button" data-qty-id="${item.id}" data-delta="-1" aria-label="Quitar uno">−</button>
-          <strong>${item.qty}</strong>
-          <button type="button" data-qty-id="${item.id}" data-delta="1" aria-label="Agregar uno">+</button>
+          <button type="button" data-qty-id="${escapeHtml(item.id)}" data-delta="-1" aria-label="Quitar uno">−</button>
+          <strong>${Number(item.qty)}</strong>
+          <button type="button" data-qty-id="${escapeHtml(item.id)}" data-delta="1" aria-label="Agregar uno">+</button>
         </div>
       </div>
     `
@@ -251,6 +305,7 @@ function closeCart() {
   els.cartDrawer.classList.remove('open');
   els.cartDrawer.setAttribute('aria-hidden', 'true');
   els.cartOverlay.classList.add('hidden');
+  els.openCartBtn?.focus();
 }
 
 function bindEvents() {
@@ -307,14 +362,24 @@ function bindEvents() {
     renderCart();
   });
 
+  els.customerName?.addEventListener('input', saveCheckoutPrefs);
+  els.employeeCode?.addEventListener('input', saveCheckoutPrefs);
+
   const checkoutBox = document.querySelector('.checkout-fields');
   if (checkoutBox) {
     checkoutBox.addEventListener('change', (e) => {
       if (e.target.matches('input[name="deliveryMode"], #outsideMetroArea')) {
         syncDeliveryVisibility();
+        saveCheckoutPrefs();
       }
     });
   }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && els.cartDrawer.classList.contains('open')) {
+      closeCart();
+    }
+  });
 
   els.openCartBtn.addEventListener('click', openCart);
   els.closeCartBtn.addEventListener('click', closeCart);
@@ -352,6 +417,7 @@ function bindEvents() {
       return;
     }
 
+    saveCheckoutPrefs();
     els.checkoutError.classList.add('hidden');
     const url = state.cart.buildWhatsAppUrl(payload);
     if (!url) return;
@@ -369,9 +435,10 @@ async function init() {
     state.cart = new CartManager(state.data.store);
 
     if (state.data.store.promoRule?.description) {
-      els.promoBanner.innerHTML = `<span>✨ ${state.data.store.promoRule.description} · ${state.data.store.shippingNote}</span>`;
+      els.promoBanner.innerHTML = `<span>✨ ${escapeHtml(state.data.store.promoRule.description)} · ${escapeHtml(state.data.store.shippingNote || '')}</span>`;
     }
 
+    applyCheckoutPrefs();
     syncDeliveryVisibility();
     renderFilters();
     renderProducts();
