@@ -7,6 +7,20 @@ function escapeText(value = '') {
     .replace(/'/g, '&#39;');
 }
 
+function normalizeText(value = '') {
+  return String(value)
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+}
+
+const STOP_WORDS = new Set([
+  'que', 'qué', 'de', 'del', 'la', 'el', 'los', 'las', 'un', 'una', 'unos', 'unas',
+  'tienes', 'tenes', 'hay', 'disponible', 'disponibles', 'precio', 'precios',
+  'cuanto', 'cuánto', 'cuesta', 'cuestan', 'vale', 'valen', 'por', 'para', 'en',
+  'me', 'mostrar', 'muestra', 'busco', 'quiero', 'catalogo', 'catálogo'
+]);
+
 export function initQuickChat(getCatalogData) {
   const fabBtn = document.getElementById('chatFabBtn');
   const widget = document.getElementById('chatWidget');
@@ -35,8 +49,13 @@ export function initQuickChat(getCatalogData) {
     return `https://wa.me/${escapeText(waNumber)}?text=${encodeURIComponent(text)}`;
   };
 
+  const formatCOP = (price) => {
+    if (!price || Number(price) <= 0) return 'Consultar precio';
+    return `$${Number(price).toLocaleString('es-CO')}`;
+  };
+
   const replyFor = (rawQuery) => {
-    const q = rawQuery.toLowerCase().trim();
+    const q = normalizeText(rawQuery).trim();
     const data = getCatalogData?.();
     const store = data?.store || {};
     const wa = store.whatsappNumber || '573007120384';
@@ -64,26 +83,67 @@ export function initQuickChat(getCatalogData) {
     }
 
     if (q === 'marcas' && Array.isArray(data?.brands) && data.brands.length) {
-      const names = data.brands.slice(0, 8).map((b) => escapeText(b.name)).join(', ');
-      return `Algunas marcas del catálogo: ${names}. También puedes usar el filtro de marcas arriba.`;
+      const names = data.brands.slice(0, 12).map((b) => escapeText(b.name)).join(', ');
+      return `Marcas en el catálogo: ${names}. Escribe el nombre de una marca para ver referencias y precios.`;
     }
 
-    const matches = (data?.products || [])
-      .filter((p) => p.name?.toLowerCase().includes(q))
-      .slice(0, 3);
+    const brands = Array.isArray(data?.brands) ? data.brands : [];
+    const brandMap = new Map(
+      brands.map((b) => [String(b.id).toLowerCase(), b.name])
+    );
+
+    const tokens = q
+      .split(/[^a-z0-9]+/)
+      .filter((t) => t.length >= 2 && !STOP_WORDS.has(t));
+
+    const matchedBrand = brands.find((b) => {
+      const bn = normalizeText(b.name);
+      const bi = normalizeText(b.id);
+      return q.includes(bn) || tokens.some((t) => bn.includes(t) || bi.includes(t));
+    });
+
+    const products = Array.isArray(data?.products) ? data.products : [];
+    const matches = products.filter((p) => {
+      const brandName = brandMap.get(String(p.brandId || '').toLowerCase()) || p.brandId || '';
+      const haystack = normalizeText(
+        `${p.name || ''} ${brandName} ${p.categoryId || ''} ${p.size || ''} ${p.description || ''}`
+      );
+      if (matchedBrand && normalizeText(p.brandId) === normalizeText(matchedBrand.id)) {
+        if (tokens.length <= 1) return true;
+      }
+      return tokens.length > 0 && tokens.every((t) => haystack.includes(t));
+    });
 
     if (matches.length) {
-      const list = matches
-        .map((p) => `• ${escapeText(p.name)} (${p.price > 0 ? `$${Number(p.price).toLocaleString('es-CO')}` : 'Consultar'})`)
+      const preview = matches.slice(0, 6);
+      const list = preview
+        .map((p) => {
+          const brandName = brandMap.get(String(p.brandId || '').toLowerCase()) || p.brandId || '';
+          const sizeTxt = p.size ? ` · ${escapeText(p.size)}` : '';
+          return `• <strong>${escapeText(p.name)}</strong> (${escapeText(brandName)}${sizeTxt}) — ${escapeText(formatCOP(p.price))}`;
+        })
         .join('<br/>');
+
+      const extraNote =
+        matches.length > preview.length
+          ? `<br/><small>Mostrando ${preview.length} de ${matches.length} referencias disponibles.</small>`
+          : '';
+
       return (
-        `Encontré esto en el catálogo:<br/>${list}` +
-        `<br/><a class="chat-wa-btn" href="${waUrl}" target="_blank" rel="noopener noreferrer">Consultar disponibilidad en WhatsApp</a>`
+        `Disponibles en catálogo (${matches.length}):<br/>${list}${extraNote}` +
+        `<br/><a class="chat-wa-btn" href="${waUrl}" target="_blank" rel="noopener noreferrer">Confirmar stock / pedir por WhatsApp</a>`
+      );
+    }
+
+    if (!data?.products?.length) {
+      return (
+        'El catálogo aún está cargando o no respondió. Intenta de nuevo en unos segundos o escríbenos:' +
+        `<br/><a class="chat-wa-btn" href="${waUrl}" target="_blank" rel="noopener noreferrer">Enviar pregunta a WhatsApp</a>`
       );
     }
 
     return (
-      'No tengo ese dato exacto aquí. Puedes enviarnos tu pregunta directa:' +
+      'No encontré coincidencias exactas en el catálogo local. Puedes escribir una marca (ej. Milagros) o enviar la consulta:' +
       `<br/><a class="chat-wa-btn" href="${waUrl}" target="_blank" rel="noopener noreferrer">Enviar pregunta a WhatsApp</a>`
     );
   };
@@ -93,10 +153,10 @@ export function initQuickChat(getCatalogData) {
     if (!clean) return;
     appendMsg(clean, 'user');
     const answer = replyFor(clean);
-    appendMsg(answer, 'bot', answer.includes('<a ') || answer.includes('<br/>'));
+    appendMsg(answer, 'bot', answer.includes('<a ') || answer.includes('<br/>') || answer.includes('<strong>'));
   };
 
-  appendMsg('¡Hola! Pregúntame por envíos, obsequio desde $250.000, ubicación o algún producto.');
+  appendMsg('¡Hola! Pregúntame por marcas (ej. Milagros), precios, disponibilidad, envíos o el obsequio desde $250.000.');
 
   const toggleWidget = (open) => {
     widget.classList.toggle('hidden', !open);
